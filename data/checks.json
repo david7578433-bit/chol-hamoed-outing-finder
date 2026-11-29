@@ -77,7 +77,7 @@
 "url": "https://www.urbanair.com/new-jersey-avenel/"
 },
 "104": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "social media page",
 "price": "not_found",
@@ -308,7 +308,7 @@
 "url": "https://harnessmuseum.com/"
 },
 "123": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 400)",
 "price": "not_found",
@@ -319,7 +319,7 @@
 "url": "https://forestparkcarousel.com/"
 },
 "124": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -361,7 +361,7 @@
 "url": "https://fantasyislandlbi.com/"
 },
 "129": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -602,13 +602,14 @@
 },
 "149": {
 "checkedAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "same",
 "note": "Spring/Summer hours match; Fall/Winter opens at 7 AM",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "Spring/Summer: 6AM - 10:00PM; Fall/Winter: 7AM - 10:00PM",
 "sitePrice": "",
-"siteUp": true,
+"siteUp": false,
 "url": "https://www.clostergolfcenter.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing"
 },
 "15": {
@@ -623,7 +624,7 @@
 "url": "https://abctoysusa.com/"
 },
 "150": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "social media page",
 "price": "not_found",
@@ -679,7 +680,7 @@
 },
 "155": {
 "checkedAt": "2026-11-15T16:43:47+00:00",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
@@ -790,7 +791,7 @@
 },
 "164": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -932,7 +933,7 @@
 "url": "https://www.capemaycountyzoo.org"
 },
 "176": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -943,7 +944,7 @@
 "url": "https://www.co.bergen.nj.us/bergen-county-zoo"
 },
 "177": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -998,7 +999,7 @@
 "url": "https://www.brandywinezoo.org"
 },
 "181": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -1043,7 +1044,7 @@
 },
 "185": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "Guide hours/price fit Trailside Zoo",
 "price": "",
@@ -1161,7 +1162,7 @@
 "url": "https://plumptonparkzoo.org"
 },
 "195": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -1266,13 +1267,14 @@
 },
 "203": {
 "checkedAt": "2026-11-15T16:43:47+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "Open play is Monday-Friday 2:30-4:00",
 "sitePrice": "",
-"siteUp": true,
+"siteUp": false,
 "url": "http://www.thenaturecompany.org/"
 },
 "204": {
@@ -1309,7 +1311,7 @@
 "url": "https://www.zooamerica.com/"
 },
 "207": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -1342,7 +1344,7 @@
 "url": "https://queenszoo.com"
 },
 "21": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -1447,7 +1449,7 @@
 },
 "219": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "Seasonal mid-April to October; Thu-Sat vs guide Wed-Fri",
 "price": "",
@@ -1571,7 +1573,7 @@
 },
 "23": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -1696,7 +1698,7 @@
 },
 "241": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "Tours at 10, 12, 2",
 "price": "",
@@ -1706,7 +1708,7 @@
 "url": "https://empirestateplaza.ny.gov/tours/new-york-state-capitol"
 },
 "242": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -1746,7 +1748,7 @@
 "url": "https://www.osv.org"
 },
 "246": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -1816,7 +1818,7 @@
 },
 "252": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "Hours not on site text",
 "price": "",
@@ -1827,7 +1829,7 @@
 },
 "253": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "No fee info on page",
 "price": "",
@@ -1876,7 +1878,7 @@
 },
 "258": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -1932,7 +1934,7 @@
 },
 "264": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "Park open April-Nov 1",
 "price": "",
@@ -1942,7 +1944,7 @@
 "url": "https://www.orangecountygov.com/1474/Gonzaga-Park"
 },
 "265": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -1971,7 +1973,7 @@
 "url": "https://parks.westchestercountyny.gov/croton-gorge-park"
 },
 "268": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -2033,7 +2035,7 @@
 "url": "https://www.keldersfarm.com"
 },
 "273": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -2080,7 +2082,7 @@
 "url": "https://www.hurdsfamilyfarm.com/"
 },
 "278": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -2122,7 +2124,7 @@
 "url": "https://lawrencefarmsorchards.com/"
 },
 "281": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -2133,7 +2135,7 @@
 "url": "https://www.rocklandcountyny.gov/Home/Components/FacilityDirectory/FacilityDirectory/22/169?widgetId=1264"
 },
 "282": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -2144,7 +2146,7 @@
 "url": "https://www.orangecountygov.com/1475/Heritage-Trail"
 },
 "283": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -2184,7 +2186,7 @@
 "url": "https://littleisland.org/"
 },
 "287": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 429)",
 "price": "not_found",
@@ -2235,7 +2237,7 @@
 "url": "https://longwoodgardens.org/"
 },
 "291": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -2255,7 +2257,7 @@
 "url": "https://njbg.org/"
 },
 "293": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -2267,7 +2269,7 @@
 },
 "294": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -2277,19 +2279,19 @@
 "url": "https://parks.ny.gov/visit/state-parks/marsha-p-johnson-state-park-east-river-state-park"
 },
 "295": {
-"checkedAt": "2026-11-26T19:21:49+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
-"note": "no hours or prices found in the page text",
+"note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
 "sitePrice": "",
-"siteUp": true,
+"siteUp": false,
 "url": "https://dep.nj.gov/parksandforests/state-park/liberty-state-park/"
 },
 "296": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "Fee is Bear Mountain park vehicle entry",
 "price": "",
@@ -2299,7 +2301,7 @@
 "url": "https://parks.ny.gov/parks/bearmountain/"
 },
 "297": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -2359,7 +2361,7 @@
 "url": "https://www.phipps.conservatory.org/"
 },
 "301": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -2388,7 +2390,7 @@
 "url": "https://www.nyc.gov/"
 },
 "304": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -2408,7 +2410,7 @@
 "url": "https://www.bergencountynj.gov/"
 },
 "306": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -2420,7 +2422,7 @@
 },
 "307": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -2431,7 +2433,7 @@
 },
 "308": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "Trailhead not specifically listed",
 "price": "",
@@ -2472,14 +2474,14 @@
 "url": "https://www.villageofmonroe.org/"
 },
 "311": {
-"checkedAt": "2026-11-26T19:21:49+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
-"note": "no hours or prices found in the page text",
+"note": "website could not be loaded (HTTP 502)",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
 "sitePrice": "",
-"siteUp": true,
+"siteUp": false,
 "url": "https://dep.nj.gov/parksandforests/state-park/ringwood-state-park/"
 },
 "312": {
@@ -2501,7 +2503,7 @@
 "url": "https://njbg.org/"
 },
 "314": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -2521,7 +2523,7 @@
 "url": "https://www.rocklandbeetours.com/"
 },
 "316": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -2641,7 +2643,7 @@
 "url": "https://www.americandream.com"
 },
 "327": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -2805,7 +2807,7 @@
 },
 "343": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "Store-specific hours not on site",
 "price": "",
@@ -2815,7 +2817,7 @@
 "url": "https://www.buildabear.com/"
 },
 "344": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -2836,7 +2838,7 @@
 },
 "346": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "Store-specific hours not on site",
 "price": "",
@@ -2884,7 +2886,7 @@
 "url": "https://goplayland.com/go-playland-nanuet/"
 },
 "350": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -2934,7 +2936,7 @@
 },
 "355": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -3018,7 +3020,7 @@
 "url": "https://www.jumpcenter.com/"
 },
 "364": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 404)",
 "price": "not_found",
@@ -3051,7 +3053,7 @@
 "url": "https://skiholidaymtn.com/"
 },
 "367": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 404)",
 "price": "not_found",
@@ -3093,7 +3095,7 @@
 "url": "https://humdingersnj.com/"
 },
 "370": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -3317,7 +3319,7 @@
 "url": "https://www.newportmansions.org/mansions-and-gardens/marble-house/"
 },
 "392": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 307)",
 "price": "not_found",
@@ -3358,7 +3360,7 @@
 },
 "396": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "Admission not stated; weekends only now",
 "price": "",
@@ -3417,7 +3419,7 @@
 "url": "https://www.umakeglass.com/"
 },
 "400": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -3639,7 +3641,7 @@
 "url": "https://www.saugertiesmarina.com"
 },
 "426": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -3660,7 +3662,7 @@
 },
 "429": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -3698,6 +3700,17 @@
 "sitePrice": "",
 "url": "https://www.cherrycrestfarm.com"
 },
+"432": {
+"checkedAt": "2026-11-29T18:24:50+00:00",
+"hours": "not_found",
+"note": "website could not be loaded (HTTP 0)",
+"price": "not_found",
+"priceChanged": false,
+"siteHours": "",
+"sitePrice": "",
+"siteUp": false,
+"url": "https://abesbuggyride.com/"
+},
 "433": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
 "hours": "",
@@ -3728,7 +3741,7 @@
 "url": "https://www.lancastercountyparks.org/"
 },
 "436": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -3759,7 +3772,7 @@
 "url": "https://www.aaabuggyrides.com"
 },
 "439": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -3799,7 +3812,7 @@
 "url": "https://www.kreiderfarms.com"
 },
 "442": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -3855,7 +3868,7 @@
 "url": "https://www.amishvillage.com"
 },
 "448": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 404)",
 "price": "not_found",
@@ -3886,7 +3899,7 @@
 "url": "https://www.k1speed.com/mount-kisco-location.html"
 },
 "450": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -3906,7 +3919,7 @@
 "url": "https://www.spymuseum.org"
 },
 "452": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -3947,7 +3960,7 @@
 },
 "456": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "Gardens closed Oct 8-10",
 "price": "",
@@ -4061,7 +4074,7 @@
 },
 "467": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
-"downAt": "2026-11-16T19:57:42+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -4149,7 +4162,7 @@
 "url": "https://www.palmspringsairmuseum.org"
 },
 "475": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -4220,7 +4233,7 @@
 "url": "https://pstramway.com"
 },
 "482": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -4231,7 +4244,7 @@
 "url": "https://www.fs.usda.gov/coronado"
 },
 "483": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -4279,7 +4292,7 @@
 },
 "488": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -4470,7 +4483,7 @@
 },
 "504": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -4507,7 +4520,7 @@
 "url": "https://www.visitsealife.com/arizona/"
 },
 "508": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -4519,7 +4532,7 @@
 },
 "509": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "Tour prices not shown",
 "price": "",
@@ -4582,7 +4595,7 @@
 "url": "https://www.skywheelmb.com"
 },
 "515": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -4611,7 +4624,7 @@
 "url": "https://www.ripleys.com/myrtlebeach/"
 },
 "518": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -4680,7 +4693,7 @@
 "url": "https://www.ducktourssouthbeach.com"
 },
 "524": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -4692,7 +4705,7 @@
 },
 "525": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -4780,7 +4793,7 @@
 "url": "https://monkeyjungle.com"
 },
 "533": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -4821,11 +4834,13 @@
 },
 "538": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "",
 "price": "",
 "siteHours": "",
 "sitePrice": "Starting at $299 (2 Hours), $399 (4 Hours), $599",
+"siteUp": false,
 "url": "https://www.miamiboatrental.com/"
 },
 "539": {
@@ -4898,7 +4913,7 @@
 "url": "https://www.k1speed.com/"
 },
 "545": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 400)",
 "price": "not_found",
@@ -4930,11 +4945,13 @@
 },
 "548": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "",
 "price": "",
 "siteHours": "10:00 AM – 4:00 PM Daily",
 "sitePrice": "$24.99 Adult One Day Pass, $14.99 Child One Day Pass (age 4-12), Free Infant/Child (age 3 and younger)",
+"siteUp": false,
 "url": "https://sarasotajunglegardens.org"
 },
 "549": {
@@ -4961,7 +4978,7 @@
 },
 "550": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -5015,7 +5032,7 @@
 "url": "https://www.ramapoparks.org/page/town-parks-2.html"
 },
 "563": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5037,7 +5054,7 @@
 "url": "http://www.ramapoparks.org/index.php?s=2"
 },
 "567": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -5048,7 +5065,7 @@
 "url": "http://www.nycgovparks.org/parks/fmcp"
 },
 "569": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -5081,7 +5098,7 @@
 "url": "http://www.ramapoparks.org/index.php?s=1"
 },
 "577": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 429)",
 "price": "not_found",
@@ -5103,7 +5120,7 @@
 "url": "https://www.kidsnshape.com/"
 },
 "581": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 404)",
 "price": "not_found",
@@ -5114,7 +5131,7 @@
 "url": "http://njpalisades.org/stateline.html"
 },
 "584": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5125,7 +5142,7 @@
 "url": "https://parks.ny.gov/parks/watkinsglen"
 },
 "587": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5147,7 +5164,7 @@
 "url": "https://littleexplorersplayhouse.com"
 },
 "592": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 404)",
 "price": "not_found",
@@ -5279,7 +5296,7 @@
 "url": "http://timeinstudio.com/"
 },
 "629": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 404)",
 "price": "not_found",
@@ -5334,7 +5351,7 @@
 "url": "http://www.lucytheelephant.org/"
 },
 "641": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5345,7 +5362,7 @@
 "url": "https://www.tenement.org/"
 },
 "645": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5356,7 +5373,7 @@
 "url": "https://parks.ny.gov/historic-sites/8/details.aspx"
 },
 "648": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -5367,7 +5384,7 @@
 "url": "http://www.waterfrontmuseum.org/"
 },
 "649": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -5378,7 +5395,7 @@
 "url": "http://nps.gov/vama"
 },
 "65": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "social media page",
 "price": "not_found",
@@ -5389,7 +5406,7 @@
 "url": "https://www.facebook.com/kidspoint772/"
 },
 "651": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -5411,7 +5428,7 @@
 "url": "http://www.nywaterway.com/HobokenNJTransitTerminalTerminal.aspx"
 },
 "657": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5422,7 +5439,7 @@
 "url": "http://www.nyharborparks.org/visit/jari.html"
 },
 "658": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -5477,7 +5494,7 @@
 "url": "https://www.centralparkpedicabs.com/"
 },
 "668": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5488,7 +5505,7 @@
 "url": "https://www.rocklandcountyny.gov/Home/Components/FacilityDirectory/FacilityDirectory/14/169"
 },
 "669": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -5510,7 +5527,7 @@
 "url": "https://www.peekabooonyc.com/"
 },
 "671": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -5521,7 +5538,7 @@
 "url": "https://www.nycgovparks.org/parks/mckinley-park"
 },
 "672": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -5532,7 +5549,7 @@
 "url": "https://www.nycgovparks.org/parks/owls-head-park"
 },
 "673": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -5543,7 +5560,7 @@
 "url": "https://www.nycgovparks.org/parks/sunset-park"
 },
 "674": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5554,7 +5571,7 @@
 "url": "https://parks.ny.gov/visit/state-parks/rockland-lake-state-park"
 },
 "676": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5565,7 +5582,7 @@
 "url": "https://parks.ny.gov/visit/state-parks/tallman-mountain-state-park"
 },
 "677": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5576,7 +5593,7 @@
 "url": "https://dec.ny.gov/places/slide-mountain-wilderness"
 },
 "678": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5598,7 +5615,7 @@
 "url": "https://autoshowny.com/"
 },
 "682": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5609,7 +5626,7 @@
 "url": "https://feroxathletics.com/"
 },
 "683": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5642,7 +5659,7 @@
 "url": "https://melodylanesny.com"
 },
 "691": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -5653,7 +5670,7 @@
 "url": "https://www.nycgovparks.org/parks/fdr-boardwalk-and-beach"
 },
 "692": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5664,7 +5681,7 @@
 "url": "https://parks.ny.gov/parks/jonesbeach/"
 },
 "693": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -5675,7 +5692,7 @@
 "url": "https://ellenvilleflightpark.com/"
 },
 "694": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -5686,7 +5703,7 @@
 "url": "https://www.nycgovparks.org/parks/planeview-park"
 },
 "699": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5741,7 +5758,7 @@
 "url": "https://www.pumpitupparty.com/roselle-park-nj/"
 },
 "72": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "social media page",
 "price": "not_found",
@@ -5796,7 +5813,7 @@
 "url": "https://www.peddlersandparchments.com/escape-room-brooklyn"
 },
 "77": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -5907,7 +5924,7 @@
 },
 "86": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-27T19:16:57+00:00",
+"downAt": "2026-11-29T18:24:50+00:00",
 "hours": "",
 "note": "Admission prices not found",
 "price": "",
@@ -5939,7 +5956,7 @@
 "url": "https://www.skyzone.com/springfield-nj/"
 },
 "89": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "social media page",
 "price": "not_found",
@@ -6049,7 +6066,7 @@
 "url": "https://www.superchargednj.com/"
 },
 "98": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
+"checkedAt": "2026-11-29T18:24:50+00:00",
 "hours": "not_found",
 "note": "social media page",
 "price": "not_found",
