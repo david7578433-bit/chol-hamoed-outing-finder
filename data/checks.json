@@ -1,6 +1,6 @@
 {
 "0": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "different",
@@ -11,9 +11,9 @@
 "url": "https://www.beatthebomb.com/locations/brooklyn"
 },
 "1": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "Website states facility operating hours vary",
+"note": "",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
@@ -22,18 +22,18 @@
 "url": "https://area53nyc.com/"
 },
 "10": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
-"note": "Website text is for Area 53 Paintball",
+"note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Monday : Closed, Tuesday : 5pm-11pm, Wednesday : 5pm – 11pm, Thursday : 5pm-11pm, Friday : 5pm-11pm, Saturday : 11am-11pm, Sunday : 11am-8pm",
-"sitePrice": "$42.42, $51.81, $44.49",
+"siteHours": "Monday: Closed, Tuesday-Friday: 5pm-11pm, Saturday: 11am-11pm, Sunday: 11am-8pm",
+"sitePrice": "$42.42 ($40 base); $51.81 ($51 base); $44.49 ($42 base)",
 "siteUp": true,
 "url": "https://area53nyc.com/williamsburg/"
 },
 "100": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
@@ -44,40 +44,40 @@
 "url": "https://tacopslasertag.com/contact/princeton-nj/"
 },
 "101": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Mon-Sun 10:00am-8:00pm (Open Play: Weekdays 10:00am-5:30pm, Weekends 1:00pm-4:30pm guaranteed)",
+"siteHours": "Monday - Sunday 10:00am to 8:00pm (Weekday Open Play: 10AM to 5:30PM Guaranteed; Weekend Open Play: 1PM to 4:30PM Guaranteed)",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://sweetspotplayhouse.com/"
 },
 "102": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
-"hours": "different",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
 "note": "",
 "price": "different",
 "priceChanged": true,
-"siteHours": "Fri 4:00 PM - 9:00 PM, Sat 12:00 PM - 10:00 PM, Sun 12:00 PM - 7:00 PM",
-"sitePrice": "2 Hours: $45.00, 3 Hours & $50 Arcade Credit: $65.00, Single: $35.00",
+"siteHours": "",
+"sitePrice": "2 HOURS OF UNLIMITED ATTRACTIONS: $45.00; 3 HOURS OF UNLIMITED ATTRACTIONS & $50 IN ARCADE CREDIT: $65.00",
 "siteUp": true,
 "url": "https://www.xtremeplayct.com/"
 },
 "103": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Fri: 3pm–10pm, Sat: 10am–10pm, Sun: 10am–8pm, Mon: 3pm–8pm",
+"siteHours": "Friday: 3 pm-10 pm, Saturday: 10 am-10 pm, Sunday: 10 am-8 pm, Monday–Thursday: 3 pm-8 pm",
 "sitePrice": "Unlimited Play Ticket: $29.99, Parent Ticket: $14.99",
 "siteUp": true,
 "url": "https://www.urbanair.com/new-jersey-avenel/"
 },
 "104": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "social media page",
 "price": "not_found",
@@ -88,62 +88,62 @@
 "url": "https://www.facebook.com/p/Thrillz-High-Flying-Adventure-Park-100089657712392/"
 },
 "105": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Tues-Fri: 1 PM to 6 PM; Sat-Sun: 10 AM to 8 PM",
+"siteHours": "Tues-Fri: 1 PM to 6 PM, Sat-Sun: 10 AM to 8 PM",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://www.xtreme.energy"
 },
 "106": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "",
+"siteHours": "Closed for private parties after 10:30 am on weekends.",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://www.twinkleplayspace.com"
 },
 "107": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Sun 10:00 AM–6:30 PM, Tue 3:00 PM–6:30 PM, Thu 11:00 PM–6:00 PM, Fri CLOSED, Sat 7:00 PM–10:00 PM",
-"sitePrice": "6 months–2 yrs: $18.99, $24.99; Additional adult: $8.99; 1 Free Adult; Socks $3.99",
+"siteHours": "Sunday 10:00 AM–6:30 PM, Tuesday 3:00 PM–6:30 PM, Thursday 11:00 PM–6:00 PM, Friday CLOSED, Saturday 7:00 PM- 10:00 PM",
+"sitePrice": "6 months–2 yrs: $18.99, $24.99, $8.99 (includes 1 Free Adult); Socks $3.99",
 "siteUp": true,
 "url": "https://www.wiggleroomusa.com/"
 },
 "108": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
-"note": "Members have 24/7 access",
+"note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Mon–Thu: 8am – 11pm, Fri: 8am – 10pm, Sat–Sun: 9am – 10pm",
-"sitePrice": "Day Pass: $38, Climbing Shoes: $6",
+"siteHours": "Mon–Thu 8am–11pm, Fri 8am–10pm, Sat–Sun 9am–10pm",
+"sitePrice": "Day Pass: $38, Climbing Shoes: $6, Yoga Mat: $2, Cycle Shoes: $2",
 "siteUp": true,
 "url": "https://www.vitalclimbinggym.com/brooklyn"
 },
 "109": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "different",
 "priceChanged": true,
 "siteHours": "",
-"sitePrice": "Date-Specific Tickets As Low As $44.99 (Reg. $53.99/$50.99 At The Gate), Guests under 36″ are free, 2027 Any Day Tickets Just $39.99",
+"sitePrice": "Date-Specific: from $44.99 (gate $50.99-$53.99); 2027 Any Day: $39.99; Under 36″: Free",
 "siteUp": true,
 "url": "https://diggerlandusa.com/"
 },
 "11": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "not_found",
@@ -154,51 +154,51 @@
 "url": "https://www.chuckecheese.com/paramus-nj/"
 },
 "110": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "",
-"sitePrice": "3 Hour Tickets – $70, 2 Hour Tickets – $60, 2 Hr Jr Explorer – $40; Same Day: 3 Hour – $77, 2 Hour – $67, 2 Hr Jr Explorer – $44",
+"sitePrice": "Tickets: 3 Hour $70, 2 Hour $60, 2 Hr Jr Explorer $40; Same Day Tickets: 3 Hour $77, 2 Hour $67, 2 Hr Jr Explorer $44",
 "siteUp": true,
 "url": "https://boundlessadventures.net/ny-park/"
 },
 "111": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "",
+"note": "See calendar for hours",
 "price": "same",
 "priceChanged": false,
 "siteHours": "",
-"sitePrice": "Book of Ten Tickets (10): $45.00, Book of Thirty Tickets (30): $100.00, Book of Sixty Tickets (60): $160.00; Go Kart: $10.00 Single Car, $5.00 Passenger Ticket",
+"sitePrice": "Book of 10 Tickets: $45.00, 30 Tickets: $100.00, 60 Tickets: $160.00; Go Kart: $10.00 Single Car, $5.00 Passenger Ticket",
 "siteUp": true,
 "url": "http://www.adventurerspark.com/"
 },
 "112": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "Office Hours 9am - 7pm",
-"sitePrice": "The price is $395 per passenger. Exclusive Two Passenger Balloon Flight: $1599 for the couple. Up to 4 passengers: $2699 for the whole group.",
+"sitePrice": "Shared group passenger ride: $395 per passenger; Two Passenger Flight: $1599; Up to 4 passengers: $2699",
 "siteUp": true,
 "url": "https://abovethecloudsinc.com/"
 },
 "113": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "Website says closed for the 2026 season",
 "price": "same",
 "priceChanged": false,
 "siteHours": "",
-"sitePrice": "GENERAL ADMISSION: $64 (SAVE $5), $55 (SAVE $9), $42 (SAVE $3), $74 (SAVE $25)",
+"sitePrice": "General Admission: $64 (SAVE $5), $55 (SAVE $9), $42 (SAVE $3), $74 (SAVE $25)",
 "siteUp": true,
 "url": "https://myadventurepark.com/location/bridgeport-ct/"
 },
 "114": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -209,29 +209,30 @@
 "url": "https://bradenbrookstables.com/"
 },
 "115": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
-"hours": "not_found",
-"note": "Website only lists holiday hours",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
+"note": "Opening weekend holiday hours shown",
 "price": "same",
 "priceChanged": false,
-"siteHours": "",
+"siteHours": "Friday 6pm-10pm, Saturday 4pm-10pm, Sunday 4pm-9pm",
 "sitePrice": "1 Day Unlimited Ticket: $36.75; 2 Day Unlimited Ticket: $42.75; Mini Golf Ticket: $14.75",
 "siteUp": true,
 "url": "https://bayvilleadventurepark.com/"
 },
 "116": {
 "checkedAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "Open seasonally April-November; hours vary by date",
 "price": "same",
 "priceChanged": false,
 "siteHours": "",
 "sitePrice": "Adventure Courses 1-4 (Ages 9+): $55; Low Rider Zip Tour (Ages 9+): $50; Kid's Treetop Adventure Courses (Ages 6+): $40",
-"siteUp": true,
+"siteUp": false,
 "url": "https://adirondackextreme.com/"
 },
 "117": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -242,7 +243,7 @@
 "url": "https://www.sixflags.com/dorneypark"
 },
 "118": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -253,7 +254,7 @@
 "url": "https://bergencountynj.gov/bergen-county-department-of-parks/campgaw-mountain-reservation/"
 },
 "119": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
@@ -265,50 +266,51 @@
 },
 "12": {
 "checkedAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "Sun–Wed 10am–7pm, Thu–Sat 10am–8pm",
 "sitePrice": "FREE with Paid Sibling, $8.49, $10.49, $13.99, $15.99, $17.49, $19.49, 1 FREE Per Child, $3.99, $5.99",
-"siteUp": true,
+"siteUp": false,
 "url": "https://catchair.com/location/"
 },
 "120": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "Closed for the winter season; re-opens end of March 2027",
+"note": "Closed for winter season; will reopen end of March",
 "price": "different",
 "priceChanged": true,
 "siteHours": "",
-"sitePrice": "Adult Admission (ages 25+): $34.99, General Admission (ages 2-24): $46.99, 1 year and younger: Free",
+"sitePrice": "Adult Admission (ages 25+): $34.99; General Admission (ages 2-24): $46.99; Sunset Savings: $32.99; 1 year and younger: Free; Alfie's Last Call: $29.50",
 "siteUp": true,
 "url": "https://adventureland.us/"
 },
 "121": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "different",
 "priceChanged": true,
 "siteHours": "",
-"sitePrice": "4-Hour Ticket: $129; All Day Ticket: $134; Twilight (3pm-10pm): $114-$119; Season Pass from $451",
+"sitePrice": "4-Hour Ticket: $129; All Day Ticket: $134; Twilight (3pm-10pm): $114-$119; Season Pass from $230",
 "siteUp": true,
 "url": "https://www.jiminypeak.com/"
 },
 "122": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Tuesday - Saturday, 10:00 a.m. - 4:00 p.m.",
-"sitePrice": "ADMISSION: $10.00 adults, $5.00 children 4-12. Current Museum and USTA members free.",
+"siteHours": "Tue–Sat 10:00 AM–4:00 PM",
+"sitePrice": "Adults: $10.00, Children (4-12): $5.00, Current Museum and USTA members: Free",
 "siteUp": true,
 "url": "https://harnessmuseum.com/"
 },
 "123": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 400)",
 "price": "not_found",
@@ -319,7 +321,7 @@
 "url": "https://forestparkcarousel.com/"
 },
 "124": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -330,40 +332,40 @@
 "url": "https://www.echolakestables.com/"
 },
 "125": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "",
-"sitePrice": "Individuo $1.35; Hoja de 50 boletos $45.95; Libro de 100 boletos $89.95; Libro de 200 boletos $159.95",
+"sitePrice": "Individual: $1.35, 50 tickets: $45.95, 100 tickets: $89.95, 200 tickets: $159.95",
 "siteUp": true,
 "url": "https://keansburgamusementpark.com/"
 },
 "126": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "Hours vary by date",
+"note": "Website shows Christmas Candylane pricing",
 "price": "different",
 "priceChanged": true,
 "siteHours": "",
-"sitePrice": "1-Day Christmas Candylane Ticket: $49.99 / $54.99; Senior: $9.99; Family 4-Pack: $50/Person; Group: $39.95",
+"sitePrice": "Family 4-Pack: $50/person; 1-Day Christmas Candylane: $49.99 (gate $89.95); Senior: $9.99",
 "siteUp": true,
 "url": "https://www.hersheypark.com/"
 },
 "128": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "Rides closed for the season; arcade open weekends",
+"note": "website could not be loaded (HTTP 202)",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
 "sitePrice": "",
-"siteUp": true,
+"siteUp": false,
 "url": "https://fantasyislandlbi.com/"
 },
 "129": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -375,30 +377,31 @@
 },
 "13": {
 "checkedAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "Sun–Wed 10am–7pm, Thu–Sat 10am–8pm",
 "sitePrice": "FREE with Paid Sibling, $15.99, $17.49, $24.99, $26.49, $7.99",
-"siteUp": true,
+"siteUp": false,
 "url": "https://catchair.com/location/paramus-nj/"
 },
 "130": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Tuesday–Thursday 3:00 PM–8:00 PM, Friday 3:00 PM–9:00 PM, Saturday 9:00 AM–8:00 PM, Sunday 9:00 AM–5:00 PM",
+"siteHours": "Tue-Thu 3:00PM-8:00PM, Fri 3:00PM-9:00PM, Sat 9:00AM-8:00PM, Sun 9:00AM-5:00PM",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://skiholidaymtn.com/"
 },
 "131": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "Closed for the season; operates spring through late fall",
+"note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "",
@@ -408,39 +411,40 @@
 },
 "132": {
 "checkedAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "Climbing days and hours vary by day and season",
 "price": "same",
 "priceChanged": false,
 "siteHours": "",
 "sitePrice": "From $57 per guest 12+; from $39 per guest; 30% Senior (60 and up); Watching is FREE",
-"siteUp": true,
+"siteUp": false,
 "url": "https://flgxnj.com/"
 },
 "133": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Open 7 Days a Week 10am – 10 Minutes before Dusk",
+"siteHours": "Open 7 Days a Week: 10am – 10 Minutes before Dusk",
 "sitePrice": "",
 "siteUp": true,
 "url": "http://www.ringhomesteadcamp.com/"
 },
 "134": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "",
-"sitePrice": "$120 /per person, $110 /per person when reserving 6 or more vehicles, $25 passenger fee (For kids 4-10 yrs old)",
+"sitePrice": "$120/person, $110/person (6+ vehicles), $25 passenger fee (kids 4-10)",
 "siteUp": true,
 "url": "https://www.njatvrentals.com/"
 },
 "135": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -451,30 +455,30 @@
 "url": "https://www.moreyspiers.com/"
 },
 "136": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
-"note": "Closed for the season; re-opens May 2027",
+"note": "Closed for the season",
 "price": "same",
 "priceChanged": false,
-"siteHours": "10am–6pm (Memorial Day weekend thru Labor Day)",
-"sitePrice": "Adults: $43.00 (Reg. $46.00), Children (2-18): $42.00 (Reg. $45.00), Seniors: $40.00, Under 24 mos: Free",
+"siteHours": "10:00 AM – 6:00 PM",
+"sitePrice": "Adults: $43.00 (Reg. $46.00), Children (2-18): $42.00 (Reg. $45.00), Seniors (62+): $40.00, Under 24 mos: Free",
 "siteUp": true,
 "url": "https://www.lomb.com/"
 },
 "137": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Sunday–Thursday 6:00 a.m. – 2:00 a.m., Friday–Saturday 6:00 a.m. – 3:30 a.m.",
+"siteHours": "Sun–Thu 6:00 AM–2:00 AM, Fri–Sat 6:00 AM–3:30 AM",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://www.rioc.ny.gov/community/transportation/tram"
 },
 "138": {
 "checkedAt": "2026-11-27T19:16:57+00:00",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
@@ -485,18 +489,18 @@
 "url": "https://playlandpark.org/"
 },
 "139": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Mon Closed (holidays 8:30am-6pm); Tue-Thu 10am-8pm; Fri 10am-8pm (until 9pm through Feb); Sat 8:30am-8pm; Sun 8:30am-6pm",
+"siteHours": "Mon Closed; Tue-Thu 10am-8pm; Fri 10am-8pm (until 9pm through Feb); Sat 8:30am-8pm; Sun 8:30am-6pm",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://mtpeter.com/"
 },
 "14": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
@@ -507,53 +511,53 @@
 "url": "https://breakpointbowl.com/"
 },
 "140": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
-"hours": "not_found",
-"note": "Hours vary by date",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
+"note": "Hours vary by date and season",
 "price": "different",
 "priceChanged": true,
-"siteHours": "",
-"sitePrice": "Flex Tickets from $39; Kids Tickets from $29/Day with Hotel Stay; Passes starting from $99",
+"siteHours": "Opening time typically 10am; Saturday: 11am - 5pm",
+"sitePrice": "Flex Tickets: $39; Kids Tickets from $29/Day with Hotel Stay; Stays from $99 per person/night; Passes from $99",
 "siteUp": true,
 "url": "https://www.legoland.com/new-york/"
 },
 "141": {
-"checkedAt": "2026-12-08T21:39:44+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "different",
 "priceChanged": true,
 "siteHours": "",
-"sitePrice": "Daily ticket: $19.99 (Nov 27); Breakfast + Full-Day: $44.99; Passes: Annual $79.99, Summer Splash $59.99",
+"sitePrice": "$19.99, Annual $79.99, Summer Splash $59.99",
 "siteUp": true,
 "url": "https://saharasams.com/"
 },
 "142": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "different",
 "priceChanged": true,
-"siteHours": "",
-"sitePrice": "All-day passes: $33; 2027 Season Passes starting at $85 (Full Season Pass: $109)",
+"siteHours": "11:00 am - 5:00pm, 4:00 pm - 8:00 pm",
+"sitePrice": "All-day passes: $33 per person; 2027 Season Passes starting at $85.00 (Full Season Pass: $109.00)",
 "siteUp": true,
 "url": "https://www.quassy.com/"
 },
 "143": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
-"sitePrice": "Full Day Access Ticket Weekdays: $99.99 +fees | Weekends/Holidays: $119.99 +fees; Twilight Access Ticket Weekdays: $59.99 +fees | Weekends/Holidays: $79.99 +fee",
+"sitePrice": "Full Day Access: Weekdays $99.99 +fees, Weekends/Holidays $119.99 +fees; Twilight: Weekdays $59.99 +fees, Weekends/Holidays $79.99 +fees",
 "siteUp": true,
 "url": "https://www.mountaincreek.com/"
 },
 "144": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "Park hours vary depending on the day and weather",
+"note": "Website states park hours vary depending on the day and weather",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
@@ -563,63 +567,65 @@
 },
 "145": {
 "checkedAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "Closed for the season",
 "price": "different",
 "priceChanged": true,
 "siteHours": "",
 "sitePrice": "Ride Tickets: $10.00 (or included in admission); Infants sitting in parents lap do not need a ticket",
-"siteUp": true,
+"siteUp": false,
 "url": "https://wildwestcity.com/"
 },
 "146": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "different",
 "priceChanged": true,
-"siteHours": "Monday - Friday 4:00pm - 9:00pm, Saturday 2:00pm - 9:00pm, Sunday 2:00pm - 8:00pm",
-"sitePrice": "Children under 2: FREE",
+"siteHours": "Mo-Fr 4:00pm-9:00pm, Sa 2:00pm-9:00pm, Su 2:00pm-8:00pm",
+"sitePrice": "Under age 2: Free; Season Pass: $205 - $225",
 "siteUp": true,
 "url": "https://www.storybookland.com/"
 },
 "147": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "different",
 "priceChanged": true,
 "siteHours": "",
-"sitePrice": "Group Admission (15-99): $44.99; Senior (65+): Free through January 3, 2027",
+"sitePrice": "Free Senior Admission (65+); Group Admission 15-99: $44.99",
 "siteUp": true,
 "url": "https://www.sixflags.com/greatadventure"
 },
 "148": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Mon-Fri: 9 AM - 4 PM; Sat-Sun: 8 AM - 4 PM",
+"siteHours": "MON - FRI: 9 AM - 4 PM, SAT - SUN: 8 AM - 4 PM",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://www.windhammountain.com/"
 },
 "149": {
 "checkedAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "Spring/Summer: 6AM - 10:00PM; Fall/Winter: 7AM - 10:00PM",
 "sitePrice": "",
-"siteUp": true,
+"siteUp": false,
 "url": "https://www.clostergolfcenter.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing"
 },
 "15": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
-"note": "Website text is for ABC Toys",
+"note": "Website is for ABC Toys",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "Sunday – Thursday 10am – 7pm, Friday 10am – 1pm, Shabbos: closed",
@@ -628,7 +634,7 @@
 "url": "https://abctoysusa.com/"
 },
 "150": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "social media page",
 "price": "not_found",
@@ -639,18 +645,18 @@
 "url": "https://www.facebook.com/sifunpark"
 },
 "151": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "Closed for the season; hours vary",
+"note": "Website says closed for the 2026 season",
 "price": "same",
 "priceChanged": false,
-"siteHours": "",
-"sitePrice": "Admission is FREE. 60 Credits $50.00, 125 Credits $90.00, 175 Credits $125.00. Rides $5.00, $8.00, $10.00.",
+"siteHours": "Kiddie Park opens 11:00 AM, Adult Rides open 12:00 PM (Saturdays, Sundays, and school holidays)",
+"sitePrice": "Admission is FREE; 60 Credits: $50.00; 125 Credits: $90.00; 175 Credits: $125.00; Rides: $5.00, $8.00, $10.00",
 "siteUp": true,
 "url": "https://www.denoswonderwheel.com/"
 },
 "152": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -661,7 +667,7 @@
 "url": "https://myadventurepark.com/"
 },
 "153": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "different",
@@ -673,18 +679,19 @@
 },
 "154": {
 "checkedAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "different",
 "priceChanged": true,
 "siteHours": "",
 "sitePrice": "$39 Adult, $37 Senior (65+), $24 Child (4-11)",
-"siteUp": true,
+"siteUp": false,
 "url": "https://www.prideofthehudson.com/"
 },
 "155": {
 "checkedAt": "2026-11-15T16:43:47+00:00",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
@@ -695,31 +702,31 @@
 "url": "https://www.nycgovparks.org/parks/flushing-meadows-corona-park"
 },
 "156": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "Website says closed for the season",
+"note": "Website text indicates Monksville Reservoir location, closed for season",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Th-Fr 10:00-17:00, Sa-Su 10:00-18:00",
-"sitePrice": "Stand-Up Paddleboard (SUP): $25, Single Kayak: $25",
+"siteHours": "Regular Season: Mon/Thurs/Fri: 10 am - 6 pm, Sat/Sun: 9 am - 7 pm, Tues/Wed: Closed",
+"sitePrice": "Stand-Up Paddleboard (SUP): $25; Single Kayak: $25",
 "siteUp": true,
 "url": "https://www.fwpaddle.com/monksville-reservoir"
 },
 "157": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Mon-Sun 09:30-21:00",
+"siteHours": "Mo-Su 09:30-21:00",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://www.circleline.com/"
 },
 "158": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "Boating hours not listed; center closed for seasonal transition",
+"note": "LeFrak Center closed for seasonal transition",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
@@ -728,7 +735,7 @@
 "url": "https://www.prospectpark.org/"
 },
 "159": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -740,17 +747,18 @@
 },
 "16": {
 "checkedAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "Sun–Wed 10am–7pm, Thu–Sat 10am–8pm",
 "sitePrice": "",
-"siteUp": true,
+"siteUp": false,
 "url": "https://catchair.com/location/"
 },
 "160": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -761,7 +769,7 @@
 "url": "https://www.nywaterway.com/"
 },
 "161": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "Website says closed for the season",
 "price": "not_found",
@@ -772,18 +780,18 @@
 "url": "http://greenwoodlakemarina.info/"
 },
 "162": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "10AM - 6PM EVERYDAY",
-"sitePrice": "Pontoon peddle boat rental: $200; Boating instruction: $150.00 / $300",
+"sitePrice": "Pontoon peddle boat rental: $200; Powerboat instruction: $150.00 / $300",
 "siteUp": true,
 "url": "https://www.saugertiesmarina.com/"
 },
 "163": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
@@ -795,7 +803,7 @@
 },
 "164": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -805,51 +813,51 @@
 "url": "https://parks.ny.gov/parks/lakewelch"
 },
 "165": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "",
+"note": "Website also lists newer fares ($5.00 one-way, $30.00 10-trip pass)",
 "price": "same",
 "priceChanged": false,
 "siteHours": "",
-"sitePrice": "Adult One-Way: $4.00; 10-Trip Pass: $27.50; Children under 44\": free; Seniors: $1.35; People with disabilities: $1.35",
+"sitePrice": "Adult One-Way: $4.00; 10-Trip Pass: $27.50; Children under 44\": free; Seniors/Disabilities: $1.35",
 "siteUp": true,
 "url": "https://www.ferry.nyc"
 },
 "166": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Seasonally open daily from 10am – 7pm",
+"siteHours": "Daily 10am – 7pm",
 "sitePrice": "Entry is Free!",
 "siteUp": true,
 "url": "https://brooklynbridgepark.org/places-to-see/playgrounds/water-lab-at-pier-6/"
 },
 "167": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "different",
 "priceChanged": true,
-"siteHours": "Thursday–Sunday 11:00 AM–7:00 PM, Monday 9:00 AM–3:00 PM (Affinity Pool only)",
-"sitePrice": "Family 4-Pack $299",
+"siteHours": "Mon 9:00 am – 3:00 pm, Tue Closed, Wed 11:00 am – 7:00 pm; Waterpark: Thu–Sun 11:00 AM – 7:00 PM, Mon 9:00 AM – 3:00 PM",
+"sitePrice": "Thursday & Friday Family 4 Pack: $99.99; Thursday Midweek Splash Pass: $29.99/person; 10 passes: $399.99; 20 passes: $699.99; Family 4-Pack $299",
 "siteUp": true,
 "url": "https://www.thekartrite.com"
 },
 "168": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Open daily 8:00 AM – 5:00 PM",
+"siteHours": "Open daily, 8:00 AM – 5:00 PM",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://sunnysidelanding.com/"
 },
 "169": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -860,29 +868,29 @@
 "url": "https://www.starshipnyc.com/"
 },
 "17": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
-"note": "",
+"note": "Open Play schedule varies by week",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Open Gym: Monday-Thursday: 7pm-10pm, Friday-Sunday: 6pm-10pm",
-"sitePrice": "Open Gym: $30.00 per day; Drop in classes: $30.00; 3 pack: $75.00; 10 Pack of Open Play Sessions: $260",
+"siteHours": "Monday-Thursday: 7pm-10pm, Friday-Sunday: 6pm-10pm",
+"sitePrice": "Open Gym: $30.00 per day; Drop in classes: $30.00; 3 pack: $75.00; 10 Pack Open Play: $260",
 "siteUp": true,
 "url": "https://brooklynzoony.com/"
 },
 "170": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "09:00 am – 05:00 pm",
-"sitePrice": "Monday - Friday day launch boat $50; Saturday & Sunday $60; Wave runner day launch $80",
+"sitePrice": "Boat launch: Mon-Fri $50, Sat-Sun $60; Wave runner day launch: $80",
 "siteUp": true,
 "url": "https://swingingbridgemarina.com/"
 },
 "171": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
@@ -893,7 +901,7 @@
 "url": "https://www.nyc.gov/html/dot/html/ferrybus/staten-island-ferry.shtml"
 },
 "172": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -904,29 +912,29 @@
 "url": "https://www.thebeastnyc.com/"
 },
 "173": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "",
-"sitePrice": "Ferry and Tour Tickets: $17.00, $23.00, $26.00; Entrance fee: Free",
+"siteHours": "Open every day year-round with the exception of Thanksgiving Day, Christmas Day",
+"sitePrice": "Entrance to monument and museums is free; Ferry and Tour Tickets: $17.00, $23.00, $26.00, Free",
 "siteUp": true,
 "url": "https://www.nps.gov/stli/"
 },
 "174": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "Monday-Tuesday: CLOSED, Wednesday-Sunday: 12:00 PM – 4:00 PM",
-"sitePrice": "$18.95 online / $19.95 onsite; $15.95 online / $16.95 onsite; $16.95 online / $17.95 onsite; FREE",
+"sitePrice": "$18.95 online / $19.95 onsite, $15.95 online / $16.95 onsite, $16.95 online / $17.95 onsite, FREE",
 "siteUp": true,
 "url": "https://elmwoodparkzoo.org"
 },
 "175": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -937,7 +945,7 @@
 "url": "https://www.capemaycountyzoo.org"
 },
 "176": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -948,7 +956,7 @@
 "url": "https://www.co.bergen.nj.us/bergen-county-zoo"
 },
 "177": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -959,34 +967,34 @@
 "url": "https://animaladventurepark.com"
 },
 "178": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "Website says closed for the season",
 "price": "different",
 "priceChanged": true,
-"siteHours": "Mon-Thu: 11 AM - 6 PM, Fri: 11 AM - 4 PM; Motzei Shabbos: 30 minutes after Shabbos ends until 1:00 AM",
-"sitePrice": "Chol Hamoed Sukkos: $18, Children under 2 free; Saturday Nights: Free; Season Pass: $50",
+"siteHours": "Monday - Thursday: 11AM – 6 PM, Friday: 11 AM – 4 PM, Motzei Shabbos from 30 minutes after Shabbos ends until 1:00 AM",
+"sitePrice": "Chol Hamoed Sukkos: $18, Children under 2 are free. Motzei Shabbos: Free admission",
 "siteUp": true,
 "url": "https://goldscheinshomestead.com/"
 },
 "179": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "10:00 AM - 4:30 PM (Mon-Fri 5:00 PM, Weekends 5:30 PM)",
-"sitePrice": "Zoo Admission: $22.95, $18.95, $16.95, FREE; Limited Admission: $15.95, $12.95, $9.95, Free",
+"siteHours": "Mon-Fri 10:00 AM - 5:00 PM; Weekends 10:00 AM - 5:30 PM",
+"sitePrice": "$22.95, $18.95, $16.95, FREE",
 "siteUp": true,
 "url": "https://centralparkzoo.com/"
 },
 "18": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
-"hours": "different",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Sunday-Monday 11:00am - 8:00pm, Tuesday Closed, Wednesday-Saturday 11:00am - 9:00pm",
+"siteHours": "",
 "sitePrice": "$12 Studio fee per painter plus ceramic items selected, starting $25 and upward",
 "siteUp": true,
 "url": "https://ridgewood.colormemine.com/"
@@ -1003,7 +1011,7 @@
 "url": "https://www.brandywinezoo.org"
 },
 "181": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -1014,41 +1022,41 @@
 "url": "https://animaladventurepark.com"
 },
 "182": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "10:00 AM - 5:00 PM daily",
+"siteHours": "10AM TO 5 PM DAILY",
 "sitePrice": "ADULT (12+): $19.00, SENIOR (65 & up): $15.00, CHILD (3-11): $13.00, CHILDREN 2 & UNDER ARE FREE",
 "siteUp": true,
 "url": "https://jenkinsons.com/aquarium"
 },
 "183": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
-"note": "Closed for the season",
+"note": "Website says closed for the season",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "10:00 AM–6:00 PM",
+"siteHours": "Open 10am - 6pm (Last admission 5pm)",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://clawsnpaws.com/"
 },
 "184": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
-"hours": "same",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "10:00 AM - 4:30 PM (Mon-Fri 5:00 PM, Weekends 5:30 PM)",
-"sitePrice": "Daytime Admission: $28.95, $26.95, $20.95, FREE",
+"siteHours": "10:00 AM - 4:30 PM / Mon-Fri 5:00 PM / 5:30 PM",
+"sitePrice": "$28.95, $26.95, $20.95, FREE",
 "siteUp": true,
 "url": "https://bronxzoo.com"
 },
 "185": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "Guide hours/price fit Trailside Zoo",
 "price": "",
@@ -1058,7 +1066,7 @@
 "url": "https://parks.ny.gov/parks/bearmountain"
 },
 "186": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
@@ -1069,60 +1077,63 @@
 "url": "https://nyaquarium.com"
 },
 "187": {
-"checkedAt": "2026-10-21T14:47:13+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "same",
 "note": "",
-"price": "",
-"siteHours": "Mon.–Fri.: 9:00 a.m.–5:00 p.m., Weekends: 9:00 a.m.–6:00 p.m.",
+"price": "same",
+"priceChanged": false,
+"siteHours": "Mon.–Fri.: 9:00 a.m.–5:00 p.m.; Weekends: 9:00 a.m.–6:00 p.m.",
 "sitePrice": "Aquarium Admission: Adult $39.95, Child $30.95, Senior $37.95",
+"siteUp": true,
 "url": "https://www.neaq.org"
 },
 "188": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "10am to 3pm Saturday & Sunday & Monday, December 28th",
-"sitePrice": "Adults (13-61) $29.95, Seniors (62+) $26.95, Children (3-12) $20.95, Toddlers (0-2) Free",
+"sitePrice": "Adults (13-61) $29.95/ea + tax, Seniors (62+) $26.95/ea +tax, Children (3-12) $20.95/ea + tax, Toddlers (0-2) Free, Military Personnel $26.95/ea+tax",
 "siteUp": true,
 "url": "https://www.longislandgamefarm.com"
 },
 "189": {
 "checkedAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "Website says closed for the season",
 "price": "different",
 "priceChanged": true,
 "siteHours": "",
 "sitePrice": "Children 2 and under & 80+ FREE; 2027 Season Pass: $69.95 - $119.95",
-"siteUp": true,
+"siteUp": false,
 "url": "https://keldersfarm.com/"
 },
 "19": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "no hours or prices found in the page text",
+"note": "website could not be loaded (HTTP 202)",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
 "sitePrice": "",
-"siteUp": true,
+"siteUp": false,
 "url": "https://climbzone.us/palisades/"
 },
 "190": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Thursday through Monday 9:30 AM to 3 PM",
-"sitePrice": "",
+"siteHours": "Thu–Mon 9:30 AM to 3 PM (last entry at 2 PM)",
+"sitePrice": "General Groups: $20-$34; School Groups: $15; Summer Camps: $18",
 "siteUp": true,
 "url": "https://www.philadelphiazoo.org"
 },
 "191": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
@@ -1133,40 +1144,40 @@
 "url": "https://nyaquarium.com"
 },
 "192": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Daily 10:00 am - 5:00 pm",
+"siteHours": "10 a.m. - 5 p.m. daily",
 "sitePrice": "Adults (age 13-64): $39.95, Children (age 3-12): $29.95, Seniors (age 65+): $34.95",
 "siteUp": true,
 "url": "https://www.maritimeaquarium.org"
 },
 "193": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
-"note": "Hours vary by season",
-"price": "same",
-"priceChanged": false,
-"siteHours": "Apr 1 to Oct 31: 10:00 AM to 4:00 PM; Nov 1 to Mar 31: Wed–Sun 10:00 AM to 3:00 PM, Mon–Tue Closed",
-"sitePrice": "Infants (ages 0-1) are free; Winter Hours: FREE, $10/Guest*, $9/Guest*",
+"note": "Winter hours: Wed–Sun 10 AM–3 PM",
+"price": "different",
+"priceChanged": true,
+"siteHours": "Apr 1 to Oct 31: 10:00 AM to 4:00 PM daily; Nov 1 to Mar 31: Wed–Sun 10:00 AM to 3:00 PM",
+"sitePrice": "Winter: $10/Guest, $9/Guest, FREE; Infants (ages 0-1) are free",
 "siteUp": true,
 "url": "https://lvzoo.org"
 },
 "194": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
-"note": "",
+"note": "Hours vary seasonally",
 "price": "same",
 "priceChanged": false,
-"siteHours": "10:00 AM–5:00 PM (Memorial Day to Labor Day: 9:00 AM–6:00 PM)",
-"sitePrice": "Adults $21.95, children ages 2–12 $15.95, seniors $18.95, under 2 free (Online: $1 more)",
+"siteHours": "Memorial Day to Labor Day: 9 a.m. to 6 p.m.; Rest of the year: 10 a.m. to 5 p.m. (7 days a week)",
+"sitePrice": "Gate: adults $21.95, children ages 2 to 12 $15.95, seniors $18.95, under 2 free. Online: $1 more each",
 "siteUp": true,
 "url": "https://plumptonparkzoo.org"
 },
 "195": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -1177,71 +1188,74 @@
 "url": "https://www.adventureaquarium.com"
 },
 "196": {
-"checkedAt": "2026-12-08T21:39:44+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "10 AM–4 PM",
-"sitePrice": "Plan-ahead dynamic pricing; children 2 and under are free, but do need a ticket",
+"siteHours": "10am-4pm",
+"sitePrice": "Plan-ahead dynamic pricing; Children 2 and under are free, but do need a ticket",
 "siteUp": true,
 "url": "https://www.mysticaquarium.org"
 },
 "197": {
-"checkedAt": "2026-10-20T14:35:30+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "same",
 "note": "",
-"price": "",
-"siteHours": "10 am-4 pm, Closed Thanksgiving and Christmas Day",
-"sitePrice": "",
+"price": "not_found",
+"priceChanged": false,
+"siteHours": "10 am-4 pm daily",
+"sitePrice": "$37.50 to $52.50",
+"siteUp": true,
 "url": "https://longislandaquarium.com"
 },
 "198": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "different",
 "priceChanged": true,
-"siteHours": "10:00am - 3:00pm",
+"siteHours": "10:00 AM - 3:00 PM",
 "sitePrice": "Adult (13 and over) $19.00, Senior (62 and over) $17.00, Child (2-12) $17.00, Baby (Under 2) Free",
 "siteUp": true,
 "url": "https://turtlebackzoo.com"
 },
 "199": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
-"note": "Winter hours shown",
+"note": "Winter operating hours effective November 1st",
 "price": "same",
 "priceChanged": false,
-"siteHours": "10:00am - 4:00pm (Last Entry 3:15pm)",
+"siteHours": "10:00 AM - 4:00 PM (last entry 3:15 PM)",
 "sitePrice": "$12.00, $9.00, $8.00, FREE (Free admission on Wednesdays after 2:00PM)",
 "siteUp": true,
 "url": "https://www.statenislandzoo.org"
 },
 "2": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Sunday 11:00-20:00, Monday 10:00-21:00, Tuesday 16:00-21:00",
+"siteHours": "",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://jumpaltitude.com/woodbridge/"
 },
 "20": {
 "checkedAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "Sun–Wed 10am–7pm, Thu–Sat 10am–8pm",
 "sitePrice": "",
-"siteUp": true,
+"siteUp": false,
 "url": "https://catchair.com/location/"
 },
 "200": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -1253,39 +1267,40 @@
 },
 "201": {
 "checkedAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "Open Friday - Tuesday 10:00 AM - 4:00 PM, Closed Wednesdays and Thursdays (Last entry 3:30 PM)",
 "sitePrice": "Adults – $12.00, Seniors – 62+ $7.00, Children 3 to 11 – $7.00 (children under 3 are free)",
-"siteUp": true,
+"siteUp": false,
 "url": "https://ahscares.org/popcorn-park/"
 },
 "202": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
-"note": "",
+"note": "Website lists Sunday 12pm-6pm (also mentions 11am-6pm in FAQ)",
 "price": "same",
 "priceChanged": false,
 "siteHours": "Mon–Sat 11am–7pm, Sun 12pm–6pm",
-"sitePrice": "Tickets Starting at $17.99, Children under 23 months free",
+"sitePrice": "General admission tickets start at $17.99; Children under 23 months free",
 "siteUp": true,
 "url": "https://www.woodbridgeaquarium.com/"
 },
 "203": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Open play is Monday-Friday 2:30-4:00",
-"sitePrice": "",
+"siteHours": "Open play: Monday-Friday 2:30-4:00",
+"sitePrice": "Only $249 per show",
 "siteUp": true,
 "url": "http://www.thenaturecompany.org/"
 },
 "204": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -1296,18 +1311,18 @@
 "url": "https://www.sixflags.com/"
 },
 "205": {
-"checkedAt": "2026-12-08T21:39:44+00:00",
-"hours": "different",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Mon-Fri 10:00 AM - 4:30 PM, 5:00 PM / 5:30 PM",
+"siteHours": "10:00 AM - 4:30 PM / Mon-Fri 5:00 PM / 5:30 PM",
 "sitePrice": "$10.95, $8.95, $7.95, FREE",
 "siteUp": true,
 "url": "https://prospectparkzoo.com/"
 },
 "206": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "different",
@@ -1318,7 +1333,7 @@
 "url": "https://www.zooamerica.com/"
 },
 "207": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -1329,7 +1344,7 @@
 "url": "https://www.trevorzoo.org"
 },
 "208": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "Closed for the winter",
 "price": "not_found",
@@ -1340,18 +1355,18 @@
 "url": "https://spacefarms.com/"
 },
 "209": {
-"checkedAt": "2026-12-08T21:39:44+00:00",
-"hours": "different",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Mon-Fri 10:00 AM - 4:30 PM / 5:00 PM / 5:30 PM",
+"siteHours": "10:00 AM - 4:30 PM / Mon-Fri 5:00 PM / 5:30 PM",
 "sitePrice": "$10.95, $8.95, $7.95, FREE",
 "siteUp": true,
 "url": "https://queenszoo.com"
 },
 "21": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -1362,18 +1377,18 @@
 "url": "https://www.buildabear.com/"
 },
 "210": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Monday - Sunday: 9:00 AM - 9:00 PM",
-"sitePrice": "$45 Observatory admission",
+"siteHours": "Daily from 9am – 9pm (Last Entry at 8:15 PM)",
+"sitePrice": "",
 "siteUp": true,
 "url": "https://www.oneworldobservatory.com"
 },
 "211": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
@@ -1384,13 +1399,13 @@
 "url": "https://www.eldridgestreet.org"
 },
 "212": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Wednesday – Sunday 10 am – 5 pm, Monday – Tuesday Closed",
-"sitePrice": "Admission to the Museum is $15 per person",
+"siteHours": "Wednesday – Sunday: 10 am – 5 pm; Monday – Tuesday: Closed",
+"sitePrice": "Admission to the Museum is $15 per person. Free every Thursday from 2 pm–5 pm.",
 "siteUp": true,
 "url": "https://www.brooklynkids.org"
 },
@@ -1406,7 +1421,7 @@
 "url": "https://njahof.org"
 },
 "214": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
@@ -1417,16 +1432,18 @@
 "url": "https://www.harbordefensemuseum.com"
 },
 "215": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
-"note": "",
-"price": "",
-"siteHours": "9 AM - 11 PM, Doors Close at 10 PM",
-"sitePrice": "$44.00, $38.00, $42.00; A $5 booking charge is added to each transaction; A $2 booking charge is added to each ticket",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
+"note": "Hours vary seasonally",
+"price": "different",
+"priceChanged": true,
+"siteHours": "10 AM - 10 PM (doors close at 9 PM)",
+"sitePrice": "Tickets from $46; A $2 booking charge is added to each ticket",
+"siteUp": true,
 "url": "https://www.esbnyc.com"
 },
 "216": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
@@ -1437,7 +1454,7 @@
 "url": "https://www.cradleofaviation.org"
 },
 "217": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
@@ -1448,19 +1465,19 @@
 "url": "https://mikdashtour.com/"
 },
 "218": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "",
-"sitePrice": "HERSHEY'S Chocolate Tour: Free; Ticket Bundles: From $51.45, $58.00, $43.00, $34.50; Attractions starting from $19.45",
+"sitePrice": "HERSHEY'S Chocolate Tour is always free; Ticket Bundles: $51.45, $58.00, $43.00, $34.50; Attractions starting from $19.45, $20.45, $25.45, $30.45; Children 2 an",
 "siteUp": true,
 "url": "https://www.chocolateworld.com/"
 },
 "219": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "Seasonal mid-April to October; Thu-Sat vs guide Wed-Fri",
 "price": "",
@@ -1470,7 +1487,7 @@
 "url": "https://parks.ny.gov/historic-sites/fortmontgomery/details.aspx"
 },
 "22": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
@@ -1481,7 +1498,7 @@
 "url": "https://www.funmaxadventurepark.com/"
 },
 "220": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
@@ -1492,29 +1509,29 @@
 "url": "https://www.crayolaexperience.com/easton"
 },
 "221": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Thursday through Monday 10am - 5pm, Closed on Tuesdays and Wednesdays",
+"siteHours": "Thursday through Monday 10am - 5pm (closed Tuesdays and Wednesdays)",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://battleshipnewjersey.org"
 },
 "222": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Open 7 days a week 10:00 am – 5:00 pm",
-"sitePrice": "Advance Purchase General Admission Fees $ 33.00, $ 22.00, Free",
+"siteHours": "Open 7 days a week: 10:00 am – 5:00 pm",
+"sitePrice": "Advance Purchase General Admission Fees: $33.00, $22.00, Free",
 "siteUp": true,
 "url": "https://momath.org"
 },
 "223": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
@@ -1525,51 +1542,51 @@
 "url": "https://museumvillage.org"
 },
 "224": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "Hours vary by date",
+"note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Dec. 9-11: 10 am - 4 pm; Dec. 12-13: 10 am - 5 pm; Dec. 16-18: 10 am - 4 pm; Dec. 19-20: 10 am - 5 pm; Dec. 26 - Jan. 1: 9 am - 5 pm",
+"siteHours": "",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://lsc.org"
 },
 "225": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Open daily, year-round; scheduled tour departure times vary by day and season",
-"sitePrice": "All children ages 4 and under receive a FREE ticket (must be included in reservation)",
+"siteHours": "Open daily, year-round; operates on scheduled tour departure times",
+"sitePrice": "All children ages 4 and under receive a FREE ticket",
 "siteUp": true,
 "url": "https://www.howecaverns.com"
 },
 "226": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "Wednesday - Sunday 10am - 5pm",
-"sitePrice": "Movies: $6; Rocket Park Mini Golf: $6; Science Playground: $6",
+"sitePrice": "",
 "siteUp": true,
 "url": "https://nysci.org"
 },
 "227": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"downAt": "2026-12-11T02:58:58+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "same",
 "note": "",
-"price": "",
-"siteHours": "Open daily 10:00 am – 5:00 pm (Grounds close at 6:00 pm)",
+"price": "not_found",
+"priceChanged": false,
+"siteHours": "Full Museum Open Daily 10:00 a.m.–5:00 p.m. Grounds close at 6:00 p.m.",
 "sitePrice": "",
-"siteUp": false,
+"siteUp": true,
 "url": "https://www.mysticseaport.org"
 },
 "228": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
@@ -1580,19 +1597,19 @@
 "url": "https://www.livingtorahmuseum.com/"
 },
 "229": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
-"hours": "same",
-"note": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
+"note": "Hours vary seasonally",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Mon-Sun and Holidays: 10 am - 5 pm (Spring/Summer: Mon-Fri 10am-5pm, Sat-Sun & Holidays 10am-6pm)",
+"siteHours": "Fall/Winter: Mon-Sun 10:00 AM - 5:00 PM; Spring/Summer: Sat-Sun & Holidays 10:00 AM - 6:00 PM",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://intrepidmuseum.org"
 },
 "23": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -1602,79 +1619,85 @@
 "url": "https://feroxathletics.com/ninja-park/"
 },
 "230": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Wednesday – Sunday, 10am to 4pm",
+"siteHours": "Wednesday – Sunday 10am to 4pm",
 "sitePrice": "Adults: $15, Children (2-17): $10, Seniors 62+: $10, Museum Members: Free, MTA Employees: Free, Visitors with Disabilities: $10",
 "siteUp": true,
 "url": "https://www.nytransitmuseum.org"
 },
 "231": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
-"note": "Website says closed for the season",
-"price": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
+"note": "Closed for the season",
+"price": "same",
+"priceChanged": false,
 "siteHours": "Closed for the Season",
 "sitePrice": "Museum + Boat Admission: Adults: $15.00, Seniors: $14.00, Children (3-15): $11.00, Children under 3: Free",
+"siteUp": true,
 "url": "https://www.canals.org"
 },
 "232": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
-"note": "Grounds open April–December; closed completely January–March",
+"note": "Grounds open April through December; closed completely January through March.",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Grounds Open: 7 days a week, April through December, 9:30 am to 4:30 pm; Closed completely January through March",
+"siteHours": "Grounds Open: 7 days a week, April through December, 9:30 am to 4:30 pm. Lyndhurst is closed completely, January through March.",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://lyndhurst.org"
 },
 "233": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
 "note": "",
-"price": "",
-"siteHours": "Monday – Thursday: 10:00AM – 5:00PM, Friday – Saturday: Closed, Sunday: 10:00AM – 5:30PM",
+"price": "same",
+"priceChanged": false,
+"siteHours": "Sunday: 10:00 AM – 5:30 PM; Monday – Thursday: 10:00 AM – 5:00 PM; Friday – Saturday: Closed",
 "sitePrice": "Child Admission (2-15): $19, Adult Admission (16+): $17, Senior Admission (65+): $16, Under 2 Years Old: Free",
+"siteUp": true,
 "url": "https://www.jcm.museum"
 },
 "234": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
-"note": "",
-"price": "",
-"siteHours": "Call for hours/tours",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
+"note": "Website instructs to call for hours",
+"price": "same",
+"priceChanged": false,
+"siteHours": "",
 "sitePrice": "Free",
+"siteUp": true,
 "url": "https://www.hudsonrivervalley.com/sites/DeWint-House-/details"
 },
 "235": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Open every day year-round",
-"sitePrice": "No entrance fee to visit museums; Ferry and Tour Tickets: $17.00, $26.00, $23.00, Free",
+"siteHours": "",
+"sitePrice": "The National Park Service does not charge an entrance fee; Ferry and Tour Tickets: $17.00, $26.00, $23.00, Free",
 "siteUp": true,
 "url": "https://www.nps.gov/stli"
 },
 "236": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Monday - Sunday 9:00 AM-9:00 PM",
-"sitePrice": "",
+"siteHours": "Monday to Sunday: 9:00 AM – 9:00 PM (Last Entry at 8:15 PM)",
+"sitePrice": "Observatory admission: $45",
 "siteUp": true,
 "url": "https://www.oneworldobservatory.com"
 },
 "237": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
-"downAt": "2026-12-08T21:39:44+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -1684,27 +1707,29 @@
 "url": "https://northlandz.com"
 },
 "238": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Edge is open daily from 9:00am until 10:00pm",
+"siteHours": "9:00 AM – 10:00 PM Daily",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://www.hudsonyardsnewyork.com/discover/edge"
 },
 "239": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "same",
 "note": "",
-"price": "",
-"siteHours": "Saturday and Sunday: Open 10:00AM to 4:00PM (guided tour at 1:00PM only). Monday through Friday: Open 10:00AM to 4:00PM for gift shop, collecting and sluicing",
+"price": "same",
+"priceChanged": false,
+"siteHours": "Mo-Su 10:00-15:00 / Weekend tour 1:00PM",
 "sitePrice": "Adults: $16.00 / $17.00, Seniors: $15.00 / $16.00, Children (4 to 12): $14.00 / $15.00, Children under 4: $5.00",
+"siteUp": true,
 "url": "https://sterlinghillminingmuseum.org"
 },
 "24": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -1725,7 +1750,7 @@
 },
 "241": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "Tours at 10, 12, 2",
 "price": "",
@@ -1735,7 +1760,7 @@
 "url": "https://empirestateplaza.ny.gov/tours/new-york-state-capitol"
 },
 "242": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -1746,28 +1771,30 @@
 "url": "https://mjhnyc.org"
 },
 "243": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "same",
 "note": "",
-"price": "",
+"price": "same",
+"priceChanged": false,
 "siteHours": "Tuesday–Sunday, 10 am–5 pm",
 "sitePrice": "Tickets In-Person: $18, Tickets In-Person: $15, Infant (Under 12 months old) Free",
+"siteUp": true,
 "url": "https://cmom.org"
 },
 "244": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
-"price": "different",
-"priceChanged": true,
-"siteHours": "Sunday–Thursday 10:00am–8:00pm, Friday & Saturday 10:00am–10:00pm",
-"sitePrice": "General Admission from $34 child, $39 adult; All Access from $69 online ($5 onsite fee); VIP from $79",
+"price": "same",
+"priceChanged": false,
+"siteHours": "Sunday - Wednesday 10:00am - 8:00pm, Thursday - Saturday 10:00am - 10:00pm; or Su-Th 10:00-20:00, Fr-Sa 10:00-22:00",
+"sitePrice": "Tickets from $34; Our Most Popular Ticket: From $69 per person; VIP: From $79; General Admission: From $34 per child, $39 per adult",
 "siteUp": true,
 "url": "https://spyscape.com"
 },
 "245": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-11-15T16:43:47+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "Prices not shown on text",
 "price": "",
@@ -1777,7 +1804,7 @@
 "url": "https://www.osv.org"
 },
 "246": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -1788,20 +1815,20 @@
 "url": "https://www.westpoint.edu"
 },
 "247": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Fridays 12:00 pm - 4:00 pm, Saturdays & Sundays 11:00 am - 4:00 pm (Planetarium evening hours: 6:30 pm – 10:30 pm); Mon–Thu closed",
-"sitePrice": "Adults: $15, Seniors: $12, Students (with ID): $12, Children under 12: $10, Military & children under 2: FREE",
+"siteHours": "Fridays 12:00 pm - 4:00pm, Saturdays & Sundays 11:00 am - 4:00 pm, Mon-Thu Closed",
+"sitePrice": "Adults – $15, Seniors – $12, Students (with ID) – $12, Children under 12 – $10, Military & children under 2 – FREE",
 "siteUp": true,
 "url": "https://www.vanderbiltmuseum.org"
 },
 "248": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
-"note": "Listed hours appear to be office hours; park is open daily 6 AM–1 AM",
+"note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "Open 7 Days a Week | 6AM - 1AM",
@@ -1810,7 +1837,7 @@
 "url": "https://www.brooklynbridgepark.org"
 },
 "249": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -1821,41 +1848,41 @@
 "url": "https://www.blackrockforest.org/"
 },
 "25": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Sunday-Wednesday 11:00am - 8:00pm, Thursday-Saturday 11:00am - 10:00pm",
+"siteHours": "Sunday - Wednesday: 11:00am - 8:00pm; Thursday - Saturday: 11:00am - 10:00pm",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://newcity.colormemine.com/"
 },
 "250": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
-"sitePrice": "",
+"sitePrice": "SeaGlass Carousel TICKETS $6.00 / perennial gardens free to the public",
 "siteUp": true,
 "url": "https://www.thebattery.org"
 },
 "251": {
-"checkedAt": "2026-10-21T14:47:13+00:00",
-"downAt": "2026-11-26T19:21:49+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "same",
 "note": "",
-"price": "",
+"price": "same",
+"priceChanged": false,
 "siteHours": "Mon-Fri: 8am-6pm, Sat: 8am-5:30pm, Closed on Sundays",
-"sitePrice": "FREE ENTRY! Some activities require an additional purchase / Petting Zoo admission is sold separately",
-"siteUp": false,
+"sitePrice": "There is no admission fee to enter our farm to visit the Farm Market and Greenhouses. Petting Zoo is ticketed entry only",
+"siteUp": true,
 "url": "https://www.abmasfarm.com"
 },
 "252": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "Hours not on site text",
 "price": "",
@@ -1866,7 +1893,7 @@
 },
 "253": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "No fee info on page",
 "price": "",
@@ -1887,7 +1914,7 @@
 "url": "https://nysba.ny.gov"
 },
 "255": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "not_found",
@@ -1898,7 +1925,7 @@
 "url": "https://www.centralparknyc.org/locations/adventure-playground"
 },
 "256": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
@@ -1909,19 +1936,19 @@
 "url": "https://www.nps.gov/dewa/planyourvisit/buttermilk-falls-trail.htm"
 },
 "257": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
-"price": "not_found",
-"priceChanged": false,
+"price": "different",
+"priceChanged": true,
 "siteHours": "",
-"sitePrice": "",
+"sitePrice": "daytime admission is pay-what-you-wish",
 "siteUp": true,
 "url": "https://www.bbg.org"
 },
 "258": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -1940,18 +1967,18 @@
 "url": "https://www.alstedefarms.com"
 },
 "26": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
-"hours": "not_found",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "",
+"siteHours": "open Thursday–Sunday",
 "sitePrice": "Park Admission: $45 +Tax, $29 +Tax, $15 +Tax",
 "siteUp": true,
 "url": "https://thefunplex.com/east-hanover/"
 },
 "261": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -1962,28 +1989,30 @@
 "url": "https://appalachiantrail.org"
 },
 "262": {
-"checkedAt": "2026-10-21T14:47:13+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "same",
 "note": "",
-"price": "",
-"siteHours": "open daily 6 am — 11 pm",
+"price": "not_found",
+"priceChanged": false,
+"siteHours": "Daily 6 am — 11 pm",
 "sitePrice": "",
+"siteUp": true,
 "url": "https://www.dominopark.com"
 },
 "263": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "",
-"sitePrice": "Early Season Day Admission: $20.95 Online, $27.95 at Gate; Summer Day Admission: $25.95 Online, $32.95 at Gate; Children 2 and under are always free",
+"sitePrice": "Early Season: $20.95 Online / $27.95 Gate; Summer: $25.95 Online / $32.95 Gate; Fall: $25.95-$40.95; Children 2 and under free",
 "siteUp": true,
 "url": "https://www.cherrycrestfarm.com"
 },
 "264": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "Park open April-Nov 1",
 "price": "",
@@ -1993,7 +2022,7 @@
 "url": "https://www.orangecountygov.com/1474/Gonzaga-Park"
 },
 "265": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -2004,19 +2033,19 @@
 "url": "https://www.nycgovparks.org/parks/fort-greene-park"
 },
 "266": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Open daily from 9 AM to 6 PM",
-"sitePrice": "Individual Admission: $20 per person (includes 1/2 Peck bag for apples); Group Admission: $72 for up to 5 people; Children under 3 are free",
+"siteHours": "Open daily from 9 AM to 6 PM.",
+"sitePrice": "Individual Admission: $20 per person; Group Admission: $72 for up to 5 people; Children under 3 are free.",
 "siteUp": true,
 "url": "https://www.drdaviesfarm.com"
 },
 "267": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -2026,7 +2055,7 @@
 "url": "https://parks.westchestercountyny.gov/croton-gorge-park"
 },
 "268": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -2037,29 +2066,29 @@
 "url": "https://parks.ny.gov/parks/goosepond-mountain"
 },
 "269": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "",
+"note": "website could not be loaded (HTTP 202)",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
 "sitePrice": "",
-"siteUp": true,
+"siteUp": false,
 "url": "https://www.njpalisades.org"
 },
 "27": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
-"price": "not_found",
+"price": "same",
 "priceChanged": false,
-"siteHours": "Open 7 days a week, 10am–6pm",
-"sitePrice": "",
+"siteHours": "Open 7 days/week 10am – 6pm",
+"sitePrice": "Drop-in Play Rate for 2 Full Hours: $25 (1 child with 1 adult), $20 each additional sibling, $5 each additional adult",
 "siteUp": true,
 "url": "https://fitkidplayandpartyplace.com/"
 },
 "270": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
@@ -2070,29 +2099,30 @@
 "url": "https://familyfunfarm.com"
 },
 "271": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Open daily from 8am to 5pm",
+"siteHours": "Daily 8am to 5pm",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://www.demarestfarms.com"
 },
 "272": {
 "checkedAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "Closed for the season",
 "price": "different",
 "priceChanged": true,
 "siteHours": "",
 "sitePrice": "Season Pass from $69.95; Buddy Ticket $16.95; Ages 2 & under and 80+ free",
-"siteUp": true,
+"siteUp": false,
 "url": "https://www.keldersfarm.com"
 },
 "273": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -2103,49 +2133,53 @@
 "url": "https://www.orangecountygov.com/1475/Heritage-Trail"
 },
 "274": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Open Everyday 9am-6pm (Cafe open until 3pm)",
-"sitePrice": "Half Share 13 weeks $365; Full Share 13 weeks $650; Half Share 18 weeks $500; Full Share 18 weeks $900",
+"siteHours": "Farm Store: Open Every Day 9am to 6pm; Cafe Hours: 9am to 3pm",
+"sitePrice": "Half Share 13 weeks $365; Full Share 13 weeks $650",
 "siteUp": true,
 "url": "https://harvestmoonfarmandorchard.com"
 },
 "275": {
-"checkedAt": "2026-10-21T14:47:13+00:00",
-"hours": "",
-"note": "",
-"price": "",
-"siteHours": "Our Governors Island location opens daily at 9am.",
-"sitePrice": "Daily rates starting at $28 / Rental Rates Starting at $20",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
+"note": "Closing time not specified",
+"price": "same",
+"priceChanged": false,
+"siteHours": "Open daily at 9am",
+"sitePrice": "Daily rates starting at $28",
+"siteUp": true,
 "url": "https://www.blazingsaddles.com/new-york/locations"
 },
 "276": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
 "note": "",
-"price": "",
-"siteHours": "Grounds open every day of the year, 8 am to dusk except in emergency conditions. Knippenberg Center open April-October, noon to 4 pm (closed Mon).",
+"price": "not_found",
+"priceChanged": false,
+"siteHours": "Laurelwood Arboretum grounds are open every day of the year, 8 am to dusk",
 "sitePrice": "",
+"siteUp": true,
 "url": "https://laurelwoodarboretum.org/"
 },
 "277": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "Website says closed for Fall 2026 until Spring of 2027",
+"note": "Closed for the season until August 28, 2027",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Saturdays & Sundays 9am to 5pm; Fridays & Mondays 10am-6pm; Tuesdays, Wednesdays, & Thursdays closed",
-"sitePrice": "Just Play Entry $12 per person ages 3-20, $5 for ages 21+; Activity Wristband $19 / $34; Kids under 3 are FREE",
+"siteHours": "Saturdays & Sundays 9am to 5pm; Fridays 10am-6pm; Tuesdays–Thursdays closed to the public",
+"sitePrice": "Just Play Entry $12 per person ages 3-20, $5 for ages 21+; Activity Wristband $19 / $34; Kids under 3 FREE",
 "siteUp": true,
 "url": "https://www.hurdsfamilyfarm.com/"
 },
 "278": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "website could not be loaded (HTTP 404)",
+"note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
@@ -2154,18 +2188,18 @@
 "url": "https://www.rocklandcountyny.gov/Home/Components/FacilityDirectory/FacilityDirectory/20/169?widgetId=1264"
 },
 "279": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Monday–Friday 8:30am - 4:00pm",
+"siteHours": "Monday – Friday 8:30am - 4:00pm",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://www.boonton.org/Facilities/Facility/Details/Grace-Lord-Park-3"
 },
 "28": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -2176,20 +2210,20 @@
 "url": "https://escaperoomnj.com/"
 },
 "280": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
-"note": "Website says closed for the season",
+"note": "Closed for the season",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Open June - October: Mon - Sun: 9:00am To 4:00pm (last entry for picking is 4:00 PM, farm closes at 5:00 PM)",
+"siteHours": "Open June - October: Mon - Sun: 9:00am To 4:00pm",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://lawrencefarmsorchards.com/"
 },
 "281": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "website could not be loaded (HTTP 404)",
+"note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
@@ -2198,7 +2232,7 @@
 "url": "https://www.rocklandcountyny.gov/Home/Components/FacilityDirectory/FacilityDirectory/22/169?widgetId=1264"
 },
 "282": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -2209,7 +2243,7 @@
 "url": "https://www.orangecountygov.com/1475/Heritage-Trail"
 },
 "283": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -2220,38 +2254,41 @@
 "url": "https://www.nycgovparks.org/parks/grand-ferry-park"
 },
 "284": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
-"note": "",
-"price": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "same",
+"note": "Trails open seasonally April 1 to November 30",
+"price": "same",
+"priceChanged": false,
 "siteHours": "Trails open: April 1 to November 30; Hours: 8:30 AM to 5:00 PM",
 "sitePrice": "Suggested donation , $10 per hiker",
+"siteUp": true,
 "url": "https://mianus.org/locations/mianus-river-gorge-preserve/"
 },
 "285": {
 "checkedAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "Closed for the season",
 "price": "same",
 "priceChanged": false,
 "siteHours": "Daily 9:00 am – 5:00 pm",
 "sitePrice": "Admission and bags free; $49.95 per car for orchard entry (includes 1/2 bushel bag)",
-"siteUp": true,
+"siteUp": false,
 "url": "https://www.maskers.com/"
 },
 "286": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
-"note": "Hours vary seasonally",
+"note": "Hours vary by date",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Daily opens at 6 AM; closes 9 PM (Nov 1–Dec 31), 11 PM (Mar 8–May 24, Sep 8–Oct 31), 12 AM (May 25–Sep 7)",
-"sitePrice": "Free and open to the public; paid ticket required for Amph performances",
+"siteHours": "Opens at 6:00 am, 365 days a year (Nov 1–Dec 31: 6 AM–9 PM; Mar 8–May 24: 6 AM–11 PM; May 25–Sep 7: 6 AM–12 AM; Sep 8–Oct 31: 6 AM–11 PM)",
+"sitePrice": "Free and open to the public",
 "siteUp": true,
 "url": "https://littleisland.org/"
 },
 "287": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -2262,49 +2299,51 @@
 "url": "http://leeturkeyfarmnj.blogspot.com/"
 },
 "288": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "same",
 "note": "",
-"price": "",
-"siteHours": "Farm and Hiking Trails: open daily 10am - 4pm (closed Thanksgiving, Christmas, & New Years).",
-"sitePrice": "Guided tours: $100-$200; Self-guided group tours: $100-$215.",
+"price": "same",
+"priceChanged": false,
+"siteHours": "Everyday 10am-4pm",
+"sitePrice": "Guided tours: $100-$200; Self-guided group tours: $100-$215",
+"siteUp": true,
 "url": "https://www.muscootfarm.org/"
 },
 "289": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"downAt": "2026-11-09T20:18:55+00:00",
-"hours": "",
-"note": "",
-"price": "",
-"siteHours": "Hours : 7:00am - 10:00pm March - November 7:00pm - 8:00pm December - February",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
+"note": "Text shows Village of Irvington planning report, not park hours",
+"price": "not_found",
+"priceChanged": false,
+"siteHours": "",
 "sitePrice": "",
-"siteUp": false,
+"siteUp": true,
 "url": "https://www.irvingtonny.gov/"
 },
 "29": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Sunday-Wednesday: 11am-6pm; Thursday, Friday, Saturday: 11am-8pm",
+"siteHours": "Sunday-Wednesday: 11am-6pm, Thursday, Friday, Saturday: 11am-8pm",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://tribeca.colormemine.com/"
 },
 "290": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
-"note": "Hours vary by season",
+"note": "",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "Daily, except Tuesdays: 10:00 am–5:00 pm; Tuesday: Closed",
-"sitePrice": "General Admission: $31",
+"sitePrice": "General Admission: $45/*$35 / $31 / $25/*$20 / Free",
 "siteUp": true,
 "url": "https://longwoodgardens.org/"
 },
 "291": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -2315,16 +2354,18 @@
 "url": "https://www.nycgovparks.org/parks/leif-ericson-park"
 },
 "292": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
-"note": "",
-"price": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
+"note": "Closes at 6 PM in winter",
+"price": "same",
+"priceChanged": false,
 "siteHours": "8:00AM to 8:00PM during Eastern Daylight Time (EDT) and 8:00AM to 6:00PM during Eastern Standard Time (EST)",
 "sitePrice": "Admission to the Botanical Garden itself is always free",
+"siteUp": true,
 "url": "https://njbg.org/"
 },
 "293": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -2336,7 +2377,7 @@
 },
 "294": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -2346,19 +2387,19 @@
 "url": "https://parks.ny.gov/visit/state-parks/marsha-p-johnson-state-park-east-river-state-park"
 },
 "295": {
-"checkedAt": "2026-11-30T23:01:03+00:00",
-"hours": "not_found",
-"note": "website could not be loaded (HTTP 0)",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "same",
+"note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "",
-"sitePrice": "",
-"siteUp": false,
+"siteHours": "Gate: 6am–10pm; Park Office: 8am–4pm, open daily",
+"sitePrice": "Pavilion A: $200 NJ Resident; $250 Non-Resident; Pavilion B: $150 NJ Resident; $200 Non-Resident",
+"siteUp": true,
 "url": "https://dep.nj.gov/parksandforests/state-park/liberty-state-park/"
 },
 "296": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "Fee is Bear Mountain park vehicle entry",
 "price": "",
@@ -2368,7 +2409,7 @@
 "url": "https://parks.ny.gov/parks/bearmountain/"
 },
 "297": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -2379,13 +2420,13 @@
 "url": "https://orchardlakefarmny.com/"
 },
 "298": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "7 days a week, 7am-6pm",
-"sitePrice": "Gardens free to the public; SeaGlass tickets $6.00",
+"siteHours": "Open every day of the year; 7 days a week, 7am-6pm",
+"sitePrice": "Perennial gardens, free to the public; SeaGlass tickets $6.00",
 "siteUp": true,
 "url": "https://www.thebattery.org/"
 },
@@ -2399,9 +2440,9 @@
 "url": "https://www.nybg.org/"
 },
 "3": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "Sessions limited to school breaks and select days; reservations required",
+"note": "Open bounce sessions vary; check calendar",
 "price": "same",
 "priceChanged": false,
 "siteHours": "",
@@ -2410,27 +2451,29 @@
 "url": "https://www.bounceu.com/paramus-nj/"
 },
 "30": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "MON-THUR: 10AM-11PM, FRI: 10AM - 12AM, SAT: 11AM-12AM, SUN: 11AM-10PM",
+"siteHours": "MON-THUR: 10AM-11PM; FRI: 10AM - 12AM; SAT: 11AM-12AM; SUN: 11AM-10PM",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://www.funstationsi.com/"
 },
 "300": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
-"note": "Admission prices vary by time and day",
-"price": "",
-"siteHours": "Monday – Thursday: 9:30 a.m. – 5 p.m., Friday: 9:30 a.m. – 10 p.m.",
-"sitePrice": "Holiday Magic: $22.95 Adults, $13.95 Children, $20.95 Seniors before 4pm weekdays; higher on evenings/weekends",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "same",
+"note": "",
+"price": "different",
+"priceChanged": true,
+"siteHours": "Open Daily 9:30 a.m. – 10 p.m. except as noted / Monday – Thursday 9:30 a.m. – 5 p.m., Friday 9:30 a.m. – 10 p.m.",
+"sitePrice": "Phipps Holiday Magic Admission: Mondays – Thursdays before 4 p.m. $25.95, $14.95, $23.95; 4 p.m. and after / Fridays – Sundays before 4 p.m. $28.95, $15.95, $26",
+"siteUp": true,
 "url": "https://www.phipps.conservatory.org/"
 },
 "301": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -2441,27 +2484,29 @@
 "url": "https://www.outhouseorchards.com/"
 },
 "302": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Everyday 9:00 am – 5:00 pm",
-"sitePrice": "Petting zoo: free",
+"siteHours": "Farm Market / Store: Everyday from 9:00 am to 5:00 pm",
+"sitePrice": "The Petting Zoo is free",
 "siteUp": true,
 "url": "https://www.ochsorchard.com/"
 },
 "303": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
 "note": "",
-"price": "",
+"price": "not_found",
+"priceChanged": false,
 "siteHours": "",
 "sitePrice": "",
+"siteUp": true,
 "url": "https://www.nyc.gov/"
 },
 "304": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -2472,16 +2517,18 @@
 "url": "https://www.tarrytowngov.com/"
 },
 "305": {
-"checkedAt": "2026-10-21T14:47:13+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
 "note": "",
-"price": "",
+"price": "not_found",
+"priceChanged": false,
 "siteHours": "",
 "sitePrice": "",
+"siteUp": true,
 "url": "https://www.bergencountynj.gov/"
 },
 "306": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -2493,7 +2540,7 @@
 },
 "307": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -2504,7 +2551,7 @@
 },
 "308": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "Trailhead not specifically listed",
 "price": "",
@@ -2514,22 +2561,24 @@
 "url": "https://parks.ny.gov/parks/sterlingforest/"
 },
 "309": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
-"note": "Website text does not mention RiverWalk Park at Tarrytown",
-"price": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
+"note": "",
+"price": "not_found",
+"priceChanged": false,
 "siteHours": "",
 "sitePrice": "",
+"siteUp": true,
 "url": "https://www.scenichudson.org/"
 },
 "31": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Monday: 10:00 am - 9:00 pm, Tue - Thur: 11:00 am - 9:00 pm, Friday: 10:00 am - 9:00 pm, Sat - Sun: 10:00 am - 9:00 pm",
-"sitePrice": "Children 4 and up $21.99 (Sat - Sun $29.99 + Tax), 3 and under $15.99, 1 Adult Free per Child, Additional Adult $7.99",
+"siteHours": "Mon 10:00 am - 9:00 pm, Tue - Thu 11:00 am - 9:00 pm, Fri - Sun 10:00 am - 9:00 pm",
+"sitePrice": "Children 4+: $21.99 (Sat - Sun $29.99 + Tax), 3 and under: $15.99, 1 Adult Free per Child, Additional Adult $7.99",
 "siteUp": true,
 "url": "https://www.flyingappleny.com/"
 },
@@ -2556,25 +2605,29 @@
 "url": "https://dep.nj.gov/parksandforests/state-park/ringwood-state-park/"
 },
 "312": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
-"note": "",
-"price": "",
-"siteHours": "Monday, Wednesday, Thursday, Friday: 10AM–6PM; Saturday, Sunday: 9AM–6PM; Tuesday: CLOSED",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
+"note": "Website says closed for the season",
+"price": "not_found",
+"priceChanged": false,
+"siteHours": "Monday 10AM–6PM, Tuesday CLOSED",
 "sitePrice": "",
+"siteUp": true,
 "url": "https://www.stormking.org/"
 },
 "313": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
-"note": "",
-"price": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
+"note": "Closes at 6 PM in winter",
+"price": "same",
+"priceChanged": false,
 "siteHours": "8:00AM to 8:00PM during Eastern Daylight Time (EDT) and 8:00AM to 6:00PM during Eastern Standard Time (EST)",
 "sitePrice": "Admission to the Botanical Garden itself is always free",
+"siteUp": true,
 "url": "https://njbg.org/"
 },
 "314": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -2585,18 +2638,18 @@
 "url": "https://parks.ny.gov/parks/minnewaskastatepark/"
 },
 "315": {
-"checkedAt": "2026-10-21T14:47:13+00:00",
-"downAt": "2026-12-10T00:28:39+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
 "note": "",
-"price": "",
+"price": "same",
+"priceChanged": false,
 "siteHours": "",
 "sitePrice": "Honey Bee Tours – $20 Per Person",
-"siteUp": false,
+"siteUp": true,
 "url": "https://www.rocklandbeetours.com/"
 },
 "316": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -2607,12 +2660,14 @@
 "url": "https://www.thruway.ny.gov/"
 },
 "317": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
-"note": "Text is for Brooklyn Bridge Park",
-"price": "",
-"siteHours": "Open 7 Days a Week | 6AM - 1AM",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
+"note": "Website text is for Brooklyn Bridge Park",
+"price": "same",
+"priceChanged": false,
+"siteHours": "7 Days a Week | 6AM - 1AM",
 "sitePrice": "Entry is Free!",
+"siteUp": true,
 "url": "https://www.brooklynbridgepark.org/"
 },
 "318": {
@@ -2625,7 +2680,7 @@
 "url": "https://www.scenichudson.org/"
 },
 "319": {
-"checkedAt": "2026-11-15T16:43:47+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 202)",
 "price": "not_found",
@@ -2636,7 +2691,7 @@
 "url": "https://www.njpalisades.org/"
 },
 "32": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -2647,27 +2702,29 @@
 "url": "https://www.daveandbusters.com/"
 },
 "320": {
-"checkedAt": "2026-11-27T19:16:57+00:00",
-"hours": "not_found",
-"note": "no hours or prices found in the page text",
-"price": "not_found",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
+"note": "",
+"price": "same",
 "priceChanged": false,
-"siteHours": "",
-"sitePrice": "",
+"siteHours": "Admission Open 10am– 5pm Stay until 6pm",
+"sitePrice": "$31.95 + tax Cash discount available only in person; $35.95 + tax – Online purchase; Children 15 months and younger free",
 "siteUp": true,
 "url": "https://www.whitepostfarms.com/"
 },
 "321": {
-"checkedAt": "2026-10-21T14:47:13+00:00",
-"hours": "",
-"note": "",
-"price": "",
-"siteHours": "Seasonally Open; 10am – 7pm; Pier 6 Water Lab: Memorial Day–September: Sunrise–Sunset (weather dependent)",
-"sitePrice": "Free",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "same",
+"note": "Open seasonally when daily temperatures are consistently in the 80s",
+"price": "same",
+"priceChanged": false,
+"siteHours": "Seasonally Open; 10am – 7pm each day",
+"sitePrice": "Entry is Free! / Brooklyn Bridge Park is free to enter!",
+"siteUp": true,
 "url": "https://www.brooklynbridgepark.org/places/water-lab/"
 },
 "322": {
-"checkedAt": "2026-11-15T16:43:47+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 202)",
 "price": "not_found",
@@ -2689,34 +2746,40 @@
 "url": "https://www.westmaplefarm.com/"
 },
 "324": {
-"checkedAt": "2026-10-21T14:47:13+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
 "note": "",
-"price": "",
+"price": "not_found",
+"priceChanged": false,
 "siteHours": "",
 "sitePrice": "",
+"siteUp": true,
 "url": "https://www.americandream.com"
 },
 "325": {
-"checkedAt": "2026-10-21T14:47:13+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
 "note": "",
-"price": "",
+"price": "not_found",
+"priceChanged": false,
 "siteHours": "",
 "sitePrice": "",
+"siteUp": true,
 "url": "https://www.americandream.com/venue/dreamworks-water-park"
 },
 "326": {
-"checkedAt": "2026-10-21T14:47:13+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
 "note": "",
-"price": "",
+"price": "not_found",
+"priceChanged": false,
 "siteHours": "",
 "sitePrice": "",
+"siteUp": true,
 "url": "https://www.americandream.com"
 },
 "327": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -2727,41 +2790,47 @@
 "url": "https://www.nickelodeonuniverse.com/"
 },
 "328": {
-"checkedAt": "2026-10-21T14:47:13+00:00",
-"hours": "",
-"note": "",
-"price": "",
-"siteHours": "",
-"sitePrice": "",
-"url": "https://www.americandream.com"
-},
-"329": {
-"checkedAt": "2026-10-21T14:47:13+00:00",
-"hours": "",
-"note": "",
-"price": "",
-"siteHours": "",
-"sitePrice": "",
-"url": "https://www.americandream.com"
-},
-"33": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "Multiple locations with differing hours",
+"note": "",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
-"sitePrice": "Admission $18.99 school days · $24.99 off days / $15.99 school days · $24.99 off days / Free",
+"sitePrice": "",
+"siteUp": true,
+"url": "https://www.americandream.com"
+},
+"329": {
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
+"note": "",
+"price": "not_found",
+"priceChanged": false,
+"siteHours": "",
+"sitePrice": "",
+"siteUp": true,
+"url": "https://www.americandream.com"
+},
+"33": {
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
+"note": "",
+"price": "not_found",
+"priceChanged": false,
+"siteHours": "Monday - Friday: 12:00 PM – 8:00 PM",
+"sitePrice": "Child admission: $18.99, $24.99; 1st adult free, each additional adult $5",
 "siteUp": true,
 "url": "https://www.hooplavip.com/"
 },
 "330": {
-"checkedAt": "2026-10-21T14:47:13+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
 "note": "",
-"price": "",
+"price": "not_found",
+"priceChanged": false,
 "siteHours": "",
 "sitePrice": "",
+"siteUp": true,
 "url": "https://www.americandream.com/venue/angry-birds-mini-golf"
 },
 "331": {
@@ -2783,12 +2852,14 @@
 "url": "https://www.legolanddiscoverycenter.com/new-jersey/"
 },
 "333": {
-"checkedAt": "2026-10-28T16:23:09+00:00",
-"hours": "",
-"note": "no hours or prices found in the page text",
-"price": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
+"note": "",
+"price": "not_found",
+"priceChanged": false,
 "siteHours": "",
 "sitePrice": "",
+"siteUp": true,
 "url": "https://dreamwheelnj.com/"
 },
 "334": {
@@ -2801,55 +2872,63 @@
 "url": "https://www.bigsnowamericandream.com/"
 },
 "335": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "no hours or prices found in the page text",
+"note": "website could not be loaded (HTTP 202)",
+"price": "not_found",
+"priceChanged": false,
+"siteHours": "",
+"sitePrice": "",
+"siteUp": false,
+"url": "https://climbzone.us/palisades/"
+},
+"336": {
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
+"note": "",
+"price": "same",
+"priceChanged": false,
+"siteHours": "Mon - Thu 11 AM - 8 PM, Friday 11 AM - 9 PM, Saturday 10 AM - 9 PM",
+"sitePrice": "$25.95, $15.95, $10.95, $7.95",
+"siteUp": true,
+"url": "https://billybeezus.com/location/palisades-center/"
+},
+"337": {
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
+"note": "",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
 "sitePrice": "",
 "siteUp": true,
-"url": "https://climbzone.us/palisades/"
-},
-"336": {
-"checkedAt": "2026-10-21T14:47:13+00:00",
-"hours": "",
-"note": "",
-"price": "",
-"siteHours": "Mon - Thu 11 AM - 7 PM, Friday 11 AM - 9 PM, Saturday 10 AM - 9 PM; Admissions desk closes 1 hour prior to closing",
-"sitePrice": "$25.95, $15.95, $10.95, $7.95",
-"url": "https://billybeezus.com/location/palisades-center/"
-},
-"337": {
-"checkedAt": "2026-10-21T14:47:13+00:00",
-"hours": "",
-"note": "",
-"price": "",
-"siteHours": "",
-"sitePrice": "",
 "url": "https://www.americandream.com/venue/tilt"
 },
 "338": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
 "note": "",
-"price": "",
-"siteHours": "Open at 10:00am daily (hours vary, e.g. 11am - 7pm / 11am - 6:30pm).",
-"sitePrice": "General Admission: $35.99; Kid Tickets: $10; Combo Tickets from $29.99.",
+"price": "different",
+"priceChanged": true,
+"siteHours": "",
+"sitePrice": "Admission: $35.99; Combo tickets: from $29.99; Free child admission with paid adult",
+"siteUp": true,
 "url": "https://www.visitsealife.com/new-jersey/"
 },
 "339": {
-"checkedAt": "2026-10-21T14:47:13+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
 "note": "",
-"price": "",
-"siteHours": "Sunday: opens: 10:00 closes: 00:00",
+"price": "not_found",
+"priceChanged": false,
+"siteHours": "",
 "sitePrice": "",
+"siteUp": true,
 "url": "https://www.daveandbusters.com/us/en/about/locations/west-nyack"
 },
 "34": {
 "checkedAt": "2026-11-27T19:16:57+00:00",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
@@ -2881,7 +2960,7 @@
 },
 "343": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "Store-specific hours not on site",
 "price": "",
@@ -2891,7 +2970,7 @@
 "url": "https://www.buildabear.com/"
 },
 "344": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -2902,19 +2981,19 @@
 "url": "https://www.5wits.com/"
 },
 "345": {
-"checkedAt": "2026-10-21T14:47:13+00:00",
-"downAt": "2026-12-11T02:58:58+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
 "note": "",
-"price": "",
+"price": "same",
+"priceChanged": false,
 "siteHours": "",
 "sitePrice": "Non-Peak General Admission $25.00, highPrice: 35.00",
-"siteUp": false,
+"siteUp": true,
 "url": "https://www.americandream.com/venue/the-rink"
 },
 "346": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "Store-specific hours not on site",
 "price": "",
@@ -2951,18 +3030,18 @@
 "url": "https://www.round1usa.com/"
 },
 "35": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Monday–Saturday: 10 AM–8 PM, Sunday: 11 AM–6 PM",
+"siteHours": "Monday - Saturday: 10 AM–8 PM; Sunday: 11 AM–6 PM",
 "sitePrice": "One adult per child is FREE with an additional charge of $10 for each extra adult",
 "siteUp": true,
 "url": "https://goplayland.com/go-playland-nanuet/"
 },
 "350": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 404)",
 "price": "not_found",
@@ -2982,7 +3061,7 @@
 "url": "https://www.slimeworld.com/"
 },
 "352": {
-"checkedAt": "2026-11-23T21:51:31+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -3012,7 +3091,7 @@
 },
 "355": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -3058,12 +3137,12 @@
 "url": "https://www.familyfunfarm.com/"
 },
 "36": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Monday-Wednesday Closed, Thursday & Friday 12:00 pm - 5:30 pm, Saturday 10:00 am - 8:30 pm, Sunday 10:00 am - 7:30 pm",
+"siteHours": "Monday-Wednesday: Closed; Thursday & Friday: 12:00 pm - 5:30 pm; Saturday: 10:00 am - 8:30 pm; Sunday: 10:00 am - 7:30 pm",
 "sitePrice": "Child Admission (includes ONE adult): $19.95, Additional Adult Admission: $7.95, Non-mobile infant (under 10 months): FREE",
 "siteUp": true,
 "url": "https://www.funtimejunction.com/"
@@ -3096,7 +3175,7 @@
 "url": "https://www.jumpcenter.com/"
 },
 "364": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 404)",
 "price": "not_found",
@@ -3129,7 +3208,7 @@
 "url": "https://skiholidaymtn.com/"
 },
 "367": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 404)",
 "price": "not_found",
@@ -3160,18 +3239,18 @@
 "url": "https://www.independenthelicopter.com/"
 },
 "37": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Monday - Thursday: 12 PM - 10 PM, Friday: 11 AM - 11 PM, Saturday: 10 AM - 12 AM, Sunday: 10 AM - 10 PM",
+"siteHours": "Monday - Tuesday: 12 PM - 10 PM; Thursday: 12 PM - 10 PM; Friday: 11 AM - 11 PM; Saturday: 10 AM - 12 AM; Sunday: 10 AM - 10 PM",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://humdingersnj.com/"
 },
 "370": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -3192,7 +3271,7 @@
 },
 "372": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
-"downAt": "2026-11-15T16:43:47+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -3203,7 +3282,7 @@
 },
 "373": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -3268,7 +3347,7 @@
 },
 "38": {
 "checkedAt": "2026-11-27T19:16:57+00:00",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
@@ -3288,12 +3367,14 @@
 "url": "https://www.whirlpooljet.com/"
 },
 "381": {
-"checkedAt": "2026-10-02T10:17:18Z",
-"hours": "",
-"note": "Hours vary by season",
-"price": "",
-"siteHours": "Mon-Thu 11AM-12AM; Fri 11AM-1AM; Sat 11AM-2AM; hours subject to change",
-"sitePrice": "2 adults $31.86; 4 adults $60.18; 6 adults $84.96",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
+"note": "Hours are subject to change; closing time may vary",
+"price": "same",
+"priceChanged": false,
+"siteHours": "Monday - Thursday 11:00 am - 11:00 pm; Friday 11:00 am - 1:00 am; Saturday - Sunday 11:00 am - 12:00 am",
+"sitePrice": "$31.86 (2 Adult Admissions); $60.18 (4 Adult Admissions); $84.96 (6 Adult Admissions)",
+"siteUp": true,
 "url": "https://www.nightmaresfearfactory.com/"
 },
 "382": {
@@ -3306,12 +3387,14 @@
 "url": "https://www.niagarafallsstatepark.com/"
 },
 "383": {
-"checkedAt": "2026-10-02T10:17:18Z",
-"hours": "",
-"note": "Closes for season Nov 8",
-"price": "",
-"siteHours": "Mon 9-4, Tue-Thu 9-5, Fri 9-7:15, Sat 9-8, Sun 9-7:30 (varies)",
-"sitePrice": "Adult $30.25; child (6-12) $19.75",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
+"note": "Ticket office opens 30 min before 1st departure and closes 15 min before last",
+"price": "same",
+"priceChanged": false,
+"siteHours": "",
+"sitePrice": "Adult Ticket $30.25; Child Ticket (6–12 years) $19.75; Free ticket with a paid adult",
+"siteUp": true,
 "url": "https://www.maidofthemist.com/"
 },
 "384": {
@@ -3333,21 +3416,25 @@
 "url": "https://www.ripleys.com/niagarafalls/"
 },
 "386": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "same",
 "note": "",
-"price": "",
+"price": "same",
+"priceChanged": false,
 "siteHours": "Monday-Sunday 9:00 AM - 5:00 PM",
 "sitePrice": "$185.00 credit card or $180.00 cash; Children 40-50 inches: $151.00; Simulator: $25.00",
+"siteUp": true,
 "url": "https://www.rainbowairinc.com/"
 },
 "387": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
 "note": "",
-"price": "",
+"price": "not_found",
+"priceChanged": false,
 "siteHours": "",
 "sitePrice": "",
+"siteUp": true,
 "url": "https://www.niagarafallsstatepark.com/"
 },
 "388": {
@@ -3360,18 +3447,20 @@
 "url": "https://www.skylon.com"
 },
 "389": {
-"checkedAt": "2026-10-18T13:41:33+00:00",
-"hours": "",
-"note": "",
-"price": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
+"note": "Website says closed for the season",
+"price": "same",
+"priceChanged": false,
 "siteHours": "",
 "sitePrice": "Child (12 and younger) .. $44.95 / $39.95",
+"siteUp": true,
 "url": "https://www.whirlpooljet.com"
 },
 "39": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "Open to public only for Chol Hamoed, vacation days, and summer months",
+"note": "Open to public for Chol Hamoed, vacation days, and summer months",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
@@ -3398,7 +3487,7 @@
 "url": "https://www.newportmansions.org/mansions-and-gardens/marble-house/"
 },
 "392": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 307)",
 "price": "not_found",
@@ -3439,7 +3528,7 @@
 },
 "396": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "Admission not stated; weekends only now",
 "price": "",
@@ -3476,29 +3565,29 @@
 "url": "https://www.vikingtoursnewport.com"
 },
 "4": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Mon - Thu 11 AM - 9 PM*, 10 AM - 10 PM*",
-"sitePrice": "$22.95, $18.95, Free, 1st Adult: $8.95, 2nd Adult: $10.95, Billy Beez socks: $3.19",
+"siteHours": "Mon - Thu 11 AM - 9 PM, 10 AM - 10 PM",
+"sitePrice": "$22.95, $18.95, Free, 1st Adult $8.95, 2nd Adult $10.95, Billy Beez socks $3.19",
 "siteUp": true,
 "url": "https://billybeezus.com/location/the-mall-at-bay-plaza/"
 },
 "40": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Sunday 11 am - 5 pm, Monday 11 am - 5 pm, Tuesday-Wednesday CLOSED, Thursday 3 pm - 9 pm, Friday-Saturday 11 am - 5 pm",
-"sitePrice": "$5 admission fee per person; projects $33 to $220",
+"siteHours": "Sunday 11 am - 5 pm; Monday 11 am - 5 pm; Tuesday - Wednesday CLOSED; Thursday 3 pm - 9 pm; Friday - Saturday 11 am - 5 pm",
+"sitePrice": "$5 admission fee per person includes two hours of crafting, all materials, and tools; projects $33 to $220",
 "siteUp": true,
 "url": "https://www.umakeglass.com/"
 },
 "400": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -3583,13 +3672,13 @@
 "url": "https://www.poconotreeventures.com"
 },
 "41": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "Mon-Tue CLOSED, Wed 4 PM - 9 PM, Fri 11 PM, Sat 11 AM, Sun 10 PM",
-"sitePrice": "Ride pass: $37.99; Individual attractions: $3 - $10; Accompanying Adult $4",
+"sitePrice": "Laser Tag $10; Ballocity $10; XD Dark Ride $7; Go-Karts (Single) $8, (Double) $10; Rides $3-$6; $37.99; $19.99; Accompanying Adult $4",
 "siteUp": true,
 "url": "https://www.iplayamerica.com/"
 },
@@ -3677,13 +3766,13 @@
 "url": "https://www.jimthorpetrolley.com/"
 },
 "42": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
-"hours": "not_found",
-"note": "Multiple locations with differing hours",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
+"note": "",
 "price": "different",
 "priceChanged": true,
-"siteHours": "",
-"sitePrice": "Admission $18.99 school days · $24.99 off days / $15.99 school days · $24.99 off days / Free",
+"siteHours": "Monday - Friday: 12:00 PM – 8:00 PM",
+"sitePrice": "Child admission: $18.99 school days, $24.99 off days; 1st adult free, each additional adult $5; socks $3.99",
 "siteUp": true,
 "url": "https://www.hooplavip.com/"
 },
@@ -3724,7 +3813,7 @@
 "url": "https://www.saugertiesmarina.com"
 },
 "426": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -3745,7 +3834,7 @@
 },
 "429": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -3755,9 +3844,9 @@
 "url": "https://dec.ny.gov/places/kaaterskill-wild-forest"
 },
 "43": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
-"hours": "not_found",
-"note": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
+"note": "Website only lists hours for Sunday and Wednesday",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "Sunday 12pm – 7pm, Wednesday 12pm – 10pm",
@@ -3824,7 +3913,7 @@
 "url": "https://www.lancastercountyparks.org/"
 },
 "436": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -3845,7 +3934,7 @@
 },
 "438": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
-"downAt": "2026-11-15T16:43:47+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -3855,7 +3944,7 @@
 "url": "https://www.aaabuggyrides.com"
 },
 "439": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -3866,13 +3955,13 @@
 "url": "https://www.crystalcavepa.com"
 },
 "44": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "Mon-Thu 10:00 am - 8:00 pm, Fri-Sun 10:00 am - 10:00 pm",
-"sitePrice": "$17.90 to $24.90; Free for 0-11 months infants if accompanying siblings; $5 per additional adult; 2 free adults per child",
+"sitePrice": "$17.90 to $24.90 (includes 2 free adults); Free for 0-11 months infants if accompanying siblings; $5 per additional adult",
 "siteUp": true,
 "url": "https://www.kidsempire.com/"
 },
@@ -3895,7 +3984,7 @@
 "url": "https://www.kreiderfarms.com"
 },
 "442": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -3951,7 +4040,7 @@
 "url": "https://www.amishvillage.com"
 },
 "448": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 404)",
 "price": "not_found",
@@ -3971,18 +4060,18 @@
 "url": "https://www.juliussturgis.com"
 },
 "45": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Mon-Thu: 12:00PM - 10:00PM, Fri: 12:00PM - 12:00AM, Sat: 10:00AM - 12:00AM, Sun: 10:00AM - 10:00PM",
-"sitePrice": "Admission is free if spectate; 1-RACE: $24, 2-RACE: $42, 3-RACE: $58, SPEEDPASS: $60; Annual License: $8.50",
+"siteHours": "MON-THU: 12:00PM - 10:00PM, FRI: 12:00PM - 12:00AM, SAT: 10:00AM - 12:00AM, SUN: 10:00AM - 10:00PM",
+"sitePrice": "Admission to spectate: free; 1-RACE: $24, 2-RACE: $42, 3-RACE: $58, SPEEDPASS: $60; Annual License: $8.50",
 "siteUp": true,
 "url": "https://www.k1speed.com/mount-kisco-location.html"
 },
 "450": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -4002,7 +4091,7 @@
 "url": "https://www.spymuseum.org"
 },
 "452": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -4043,7 +4132,7 @@
 },
 "456": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "Gardens closed Oct 8-10",
 "price": "",
@@ -4080,13 +4169,13 @@
 "url": "https://www.supremecourt.gov"
 },
 "46": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Monday: Closed, Tuesday – Friday: 9:00 AM – 3:00 PM, Saturday & Sunday: 10:00 AM – 5:30 PM",
-"sitePrice": "There is no charge for infants under 12 months.",
+"siteHours": "Monday: Closed; Tuesday – Friday: 9:00 AM – 3:00 PM; Saturday & Sunday: 10:00 AM – 5:30 PM",
+"sitePrice": "There is no charge for infants under 12 months",
 "siteUp": true,
 "url": "http://www.imaginethatmuseum.com/"
 },
@@ -4157,7 +4246,7 @@
 },
 "467": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -4167,7 +4256,7 @@
 "url": "https://www.arrowheadqueen.com"
 },
 "468": {
-"checkedAt": "2026-12-10T00:28:39+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 404)",
 "price": "not_found",
@@ -4189,12 +4278,12 @@
 "url": "https://www.bigbearsnowplay.com"
 },
 "47": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Sun 10:00-18:00, Mon 10:00-12:30, Tue 14:00-21:00, Thu 10:00AM-9:00PM",
+"siteHours": "Sun 10:00-18:00, Mon 10:00-12:30, Tue 14:00-21:00, Fri 10:00AM - 9:00PM",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://www.iflyworld.com/queens/"
@@ -4231,7 +4320,7 @@
 "url": "https://www.sunnylands.org"
 },
 "473": {
-"checkedAt": "2026-12-10T00:28:39+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 404)",
 "price": "not_found",
@@ -4251,7 +4340,7 @@
 "url": "https://www.palmspringsairmuseum.org"
 },
 "475": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -4262,7 +4351,7 @@
 "url": "https://www.rivcoparks.org/idyllwild-park"
 },
 "476": {
-"checkedAt": "2026-12-10T00:28:39+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 404)",
 "price": "not_found",
@@ -4293,18 +4382,18 @@
 "url": "https://www.fs.usda.gov/sbnf"
 },
 "48": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "Mon-Thu 10:00 am - 8:00 pm, Fri-Sun 10:00 am - 10:00 pm",
-"sitePrice": "$17.90 to $24.90; Free for 0-11 months infants if accompanying siblings; $5 per additional adult; 2 free adults per child",
+"sitePrice": "$17.90 to $24.90 (includes 2 free adults); Free for 0-11 months infants if accompanying siblings; $5 per additional adult",
 "siteUp": true,
 "url": "https://www.kidsempire.com/"
 },
 "480": {
-"checkedAt": "2026-12-10T00:28:39+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 404)",
 "price": "not_found",
@@ -4316,7 +4405,7 @@
 },
 "481": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
-"downAt": "2026-11-15T16:43:47+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -4326,9 +4415,9 @@
 "url": "https://pstramway.com"
 },
 "482": {
-"checkedAt": "2026-12-08T21:39:44+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "website could not be loaded (HTTP 403)",
+"note": "website could not be loaded (HTTP 404)",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
@@ -4337,7 +4426,7 @@
 "url": "https://www.fs.usda.gov/coronado"
 },
 "483": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -4385,7 +4474,7 @@
 },
 "488": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -4406,13 +4495,13 @@
 "url": "https://www.sabinocanyon.com"
 },
 "49": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "Mon-Thurs: 10 am to 7 pm, Friday & Saturday: 10 am to 9 pm, Sunday: 11 am to 6 pm",
-"sitePrice": "Skip It! Express Entry Pass: $55.00; Friday Twilight Special: $32.00; It + Zip It: $42 Online / $47 Walk-in",
+"sitePrice": "Skip It! Express Entry Pass (2 Hrs): $55.00; Friday Twilight Special: $32.00; It + Zip It (2 Hrs): $42 Online / $47 Walk-in, $29 Online / $32 Walk-in",
 "siteUp": true,
 "url": "https://www.itatjordans.com/"
 },
@@ -4436,7 +4525,7 @@
 },
 "492": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
-"downAt": "2026-11-15T16:43:47+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "Hours vary by season",
 "price": "",
@@ -4511,23 +4600,23 @@
 "url": "https://www.caywoodfarms.com/"
 },
 "5": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Monday : Closed, Tuesday : 5pm-11pm, Wednesday : 5pm – 11pm, Thursday : 5pm-11pm, Friday : 5pm-11pm, Saturday : 11am-11pm, Sunday : 11am-8pm",
+"siteHours": "Monday: Closed, Tuesday: 5pm-11pm, Wednesday: 5pm–11pm, Thursday: 5pm-11pm, Friday: 5pm-11pm, Saturday: 11am-11pm, Sunday: 11am-8pm",
 "sitePrice": "$42.42, $51.81, $44.49",
 "siteUp": true,
 "url": "https://area53nyc.com/williamsburg/"
 },
 "50": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Sun 10:00-18:00, Tue 14:00-21:00, Wed 09:30-17:00, Thu 9:30AM-4:30PM",
+"siteHours": "Sun 10:00-18:00, Tue 14:00-21:00, Wed 09:30-17:00, Fri 12:00PM - 9:00PM",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://www.iflyworld.com/westchester/"
@@ -4556,7 +4645,7 @@
 },
 "502": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
-"downAt": "2026-11-15T16:43:47+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -4578,7 +4667,7 @@
 },
 "504": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -4615,7 +4704,7 @@
 "url": "https://www.visitsealife.com/arizona/"
 },
 "508": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -4627,7 +4716,7 @@
 },
 "509": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "Tour prices not shown",
 "price": "",
@@ -4637,7 +4726,7 @@
 "url": "https://azstateparks.com/kartchner"
 },
 "51": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
@@ -4648,7 +4737,7 @@
 "url": "https://kidsnaction.com/?utm_source=google&utm_medium=organic&utm_campaign=business_listing"
 },
 "511": {
-"checkedAt": "2026-11-15T16:43:47+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 202)",
 "price": "not_found",
@@ -4690,7 +4779,7 @@
 "url": "https://www.skywheelmb.com"
 },
 "515": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -4719,7 +4808,7 @@
 "url": "https://www.ripleys.com/myrtlebeach/"
 },
 "518": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -4741,13 +4830,13 @@
 "url": "https://www.broadwaygrandprix.com"
 },
 "52": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "Mon-Thu 10:00 am - 8:00 pm, Fri-Sun 10:00 am - 10:00 pm",
-"sitePrice": "General Admission: $17.90 to $24.90, Free for 0-11 months infants if accompanying siblings, 2 adults included for free, $5 per additional adult",
+"sitePrice": "$17.90 to $24.90 (includes 2 free adults); Free for 0-11 months infants if accompanying siblings; $5 per additional adult",
 "siteUp": true,
 "url": "https://www.kidsempire.com/"
 },
@@ -4788,7 +4877,7 @@
 "url": "https://www.ducktourssouthbeach.com"
 },
 "524": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -4800,7 +4889,7 @@
 },
 "525": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -4811,16 +4900,18 @@
 },
 "526": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
 "siteHours": "",
 "sitePrice": "Boats from $250.00 to $10,000.00; shared tours from $79/guest",
+"siteUp": false,
 "url": "https://www.beachboatrental.com/"
 },
 "527": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
-"downAt": "2026-11-15T16:43:47+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -4850,12 +4941,12 @@
 "url": "https://aquariusboattours.com/"
 },
 "53": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Mon/Wed: 9:30 AM - 3:30 PM; Tue: 9:30 AM - 3:30 PM, 7:00 PM - 9:30 PM; Thu: 7:00 PM - 9:30 PM; Fri: 3:00 PM - 5:00 PM; Sat-Sun: Call for weekend hours",
+"siteHours": "Mon-Wed 9:30 AM - 3:30 PM, Tue 7:00 PM - 9:30 PM, Thu 7:00 PM - 9:30 PM, Fri 3:00 PM - 5:00 PM, Sat - Sun Call",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://jillsceramics.com"
@@ -4888,7 +4979,7 @@
 "url": "https://monkeyjungle.com"
 },
 "533": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -4948,12 +5039,12 @@
 "url": "https://www.zoomiami.org"
 },
 "54": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Sun 10:00-19:00, Tue 14:00-21:00, Wed 11:00-21:00, Thu 1:00PM-9:00PM",
+"siteHours": "Sun 10:00-19:00, Tue 14:00-21:00, Wed 11:00-21:00, Fri 10:00AM - 9:00PM",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://www.iflyworld.com/paramus/"
@@ -5008,7 +5099,7 @@
 "url": "https://www.k1speed.com/"
 },
 "545": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 400)",
 "price": "not_found",
@@ -5051,7 +5142,7 @@
 },
 "549": {
 "checkedAt": "2026-10-18T13:41:33+00:00",
-"downAt": "2026-11-15T16:43:47+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "",
 "price": "",
@@ -5061,13 +5152,13 @@
 "url": "https://eboatstampa.com/"
 },
 "55": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
-"hours": "same",
-"note": "Sunday hours not specified",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
+"note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Saturday: 1:00 pm - 5:00 pm",
-"sitePrice": "Open Jump Trampolines: $27.99, $33.99, $45.99",
+"siteHours": "Saturday 1:00 pm - 5:00 pm",
+"sitePrice": "Open Jump Trampolines $ 27.99, $ 33.99, $ 45.99",
 "siteUp": true,
 "url": "https://libertyheightsny.com"
 },
@@ -5116,13 +5207,13 @@
 "url": "https://www.stuartsfarm.com/"
 },
 "56": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "MONDAY 3:00PM-8:30PM, FRIDAY 3:00PM - 10:00PM, SATURDAY 10:00AM-11:00PM, SUNDAY 10:00AM-8:30PM",
-"sitePrice": "One Hour Action Pass $25, Parent Pass $10, FAMILY 4 PACK $150, FAMILY 6 PACK $220, Launch grip socks $4",
+"siteHours": "Monday 3:00PM-8:30PM, Friday 3:00PM - 10:00PM, Saturday 10:00AM-11:00PM, Sunday 10:00AM-8:30PM",
+"sitePrice": "One Hour Action Pass $25, Parent Pass $10, Launch grip socks $4, FAMILY 4 PACK $150, FAMILY 6 PACK $220",
 "siteUp": true,
 "url": "https://launchfamilyentertainment.com/queens/"
 },
@@ -5138,9 +5229,9 @@
 "url": "https://www.ramapoparks.org/page/town-parks-2.html"
 },
 "563": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "website could not be loaded (HTTP 404)",
+"note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
@@ -5160,7 +5251,7 @@
 "url": "http://www.ramapoparks.org/index.php?s=2"
 },
 "567": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -5171,7 +5262,7 @@
 "url": "http://www.nycgovparks.org/parks/fmcp"
 },
 "569": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -5182,13 +5273,13 @@
 "url": "http://parks.westchestergov.com/kingsland-point-park"
 },
 "57": {
-"checkedAt": "2026-12-10T00:28:39+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Mon-Fri 12.00 pm - 8.00 pm, Sat-Sun 10.00 am - 8.00 pm",
-"sitePrice": "Mon-Fri: $15 per Child & 2 Adults/Each Add Adult $5; Sat-Sun/Holidays: $15 per Child & 1 Adult/Each Add Adult $5",
+"siteHours": "Monday - Friday 12.00 pm - 8.00 pm, Saturday - Sunday 10.00 am - 8.00 pm",
+"sitePrice": "Monday-Friday: $15 per Child & 2 Adults/Each Add Adult $5; Saturday-Sunday/Holidays/School Breaks: $15 per Child & 1 Adult/Each Add Adult $5",
 "siteUp": true,
 "url": "https://www.land-o-fun.com/"
 },
@@ -5204,7 +5295,7 @@
 "url": "http://www.ramapoparks.org/index.php?s=1"
 },
 "577": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 429)",
 "price": "not_found",
@@ -5215,20 +5306,20 @@
 "url": "https://en.wikipedia.org/wiki/Piermont,_New_York"
 },
 "58": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "",
-"sitePrice": "OPEN PLAY SESSIONS 2 Hours: $18 Per Child",
+"sitePrice": "Open Play: 2 Hours $18 Per Child",
 "siteUp": true,
 "url": "https://www.kidsnshape.com/"
 },
 "581": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "website could not be loaded (HTTP 404)",
+"note": "website could not be loaded (HTTP 202)",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
@@ -5237,7 +5328,7 @@
 "url": "http://njpalisades.org/stateline.html"
 },
 "584": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5248,7 +5339,7 @@
 "url": "https://parks.ny.gov/parks/watkinsglen"
 },
 "587": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 404)",
 "price": "not_found",
@@ -5259,7 +5350,7 @@
 "url": "https://www.villageofossiningny.gov/recreation-and-parks-department"
 },
 "59": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
@@ -5270,9 +5361,9 @@
 "url": "https://littleexplorersplayhouse.com"
 },
 "592": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "website could not be loaded (HTTP 404)",
+"note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
@@ -5324,19 +5415,30 @@
 "siteUp": true,
 "url": "http://www.escaperoomnj.com/"
 },
-"6": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"599": {
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "",
+"note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
 "sitePrice": "",
-"siteUp": true,
+"siteUp": false,
+"url": "http://faoschwarz.com/"
+},
+"6": {
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
+"note": "website could not be loaded (HTTP 403)",
+"price": "not_found",
+"priceChanged": false,
+"siteHours": "",
+"sitePrice": "",
+"siteUp": false,
 "url": "https://www.americangirl.com/"
 },
 "60": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
@@ -5358,13 +5460,13 @@
 "url": "http://www.jumpinjaxkids.com/"
 },
 "61": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "",
-"sitePrice": "OPEN PLAY SESSIONS 2 Hours: $18 Per Child",
+"sitePrice": "Open Play: 2 Hours $18 Per Child",
 "siteUp": true,
 "url": "https://www.kidsnshape.com/"
 },
@@ -5402,7 +5504,7 @@
 "url": "http://timeinstudio.com/"
 },
 "629": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 404)",
 "price": "not_found",
@@ -5413,13 +5515,13 @@
 "url": "https://www.wildchildplayspace.com/"
 },
 "63": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
-"hours": "different",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "11am - 5pm (Last entry at 3:30pm)",
-"sitePrice": "Tickets from $24.99; ADMISSION: $24.99, $27.99; Annual Pass: $69",
+"siteHours": "Friday 11am - 5pm, Saturday 10am - 7pm",
+"sitePrice": "Tickets from $24.99, ADMISSION $24.99, $27.99, Annual Pass now only $69",
 "siteUp": true,
 "url": "https://www.legolanddiscoverycenter.com/westchester/"
 },
@@ -5435,13 +5537,13 @@
 "url": "http://www.tikiactionpark.com/"
 },
 "64": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "",
-"sitePrice": "$25.95 per child; $41.95 per child; $44.95 per child; $49.95 per child",
+"siteHours": "3pm-11pm, 11am-11pm",
+"sitePrice": "Ticket Prices: $25.95 per child, $41.95 per child, $44.95 per child, $49.95 per child",
 "siteUp": true,
 "url": "https://longisland.laserbounce.com/"
 },
@@ -5457,7 +5559,7 @@
 "url": "http://www.lucytheelephant.org/"
 },
 "641": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5468,7 +5570,7 @@
 "url": "https://www.tenement.org/"
 },
 "645": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5490,7 +5592,7 @@
 "url": "http://www.waterfrontmuseum.org/"
 },
 "649": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -5501,7 +5603,7 @@
 "url": "http://nps.gov/vama"
 },
 "65": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "social media page",
 "price": "not_found",
@@ -5512,7 +5614,7 @@
 "url": "https://www.facebook.com/kidspoint772/"
 },
 "651": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -5534,7 +5636,7 @@
 "url": "http://www.nywaterway.com/HobokenNJTransitTerminalTerminal.aspx"
 },
 "657": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5545,7 +5647,7 @@
 "url": "http://www.nyharborparks.org/visit/jari.html"
 },
 "658": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -5557,13 +5659,14 @@
 },
 "66": {
 "checkedAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "Mon - Thu 10:00 AM - 7:00 PM, Fri - Sun 10:00 AM - 8:00 PM",
 "sitePrice": "Under 10 Months Free, 1 Free Adult per child admission, Additional Adult $5",
-"siteUp": true,
+"siteUp": false,
 "url": "https://rainbowplayspace.com/bensonhurst/"
 },
 "663": {
@@ -5578,7 +5681,7 @@
 "url": "http://www.flycharmny.com/?utm_campaign=gmb"
 },
 "664": {
-"checkedAt": "2026-11-15T16:43:47+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 202)",
 "price": "not_found",
@@ -5600,9 +5703,9 @@
 "url": "https://www.centralparkpedicabs.com/"
 },
 "668": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "website could not be loaded (HTTP 404)",
+"note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
@@ -5611,7 +5714,7 @@
 "url": "https://www.rocklandcountyny.gov/Home/Components/FacilityDirectory/FacilityDirectory/14/169"
 },
 "669": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -5622,18 +5725,18 @@
 "url": "https://www.nycgovparks.org/parks/gravesend-park"
 },
 "67": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "Sunday-Thursday 10:00 AM - 6:00 PM, Friday - Saturday 10:00 AM - 7:00 PM",
-"sitePrice": "$20 for one hour including one kid and one adult. $25 for two hours including one kid and one adult. Additional adult is $10.",
+"sitePrice": "$20 for 1 hr (1 kid + 1 adult), $25 for 2 hrs (1 kid + 1 adult), additional adult $10, $5 per child additional hour",
 "siteUp": true,
 "url": "https://www.peekabooonyc.com/"
 },
 "671": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -5644,7 +5747,7 @@
 "url": "https://www.nycgovparks.org/parks/mckinley-park"
 },
 "672": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -5655,7 +5758,7 @@
 "url": "https://www.nycgovparks.org/parks/owls-head-park"
 },
 "673": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -5666,7 +5769,7 @@
 "url": "https://www.nycgovparks.org/parks/sunset-park"
 },
 "674": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5677,7 +5780,7 @@
 "url": "https://parks.ny.gov/visit/state-parks/rockland-lake-state-park"
 },
 "676": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5688,7 +5791,7 @@
 "url": "https://parks.ny.gov/visit/state-parks/tallman-mountain-state-park"
 },
 "677": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5699,7 +5802,7 @@
 "url": "https://dec.ny.gov/places/slide-mountain-wilderness"
 },
 "678": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5710,18 +5813,18 @@
 "url": "https://parks.ny.gov/visit/state-parks/harriman-state-park"
 },
 "68": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
-"note": "Dates: March 26 to April 4, 2027",
+"note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Monday – Thursday 10am – 8pm, Fridays & Saturdays 10am – 10pm, Sunday 10am – 7pm",
-"sitePrice": "Adult Admission, ages 13 & over: $22; Child Admission, ages 3-12 years old: $8; Children 2 years & under: $0",
+"siteHours": "Monday – Thursday 10am – 8pm; Fridays & Saturdays 10am – 10pm; Sunday 10am – 7pm",
+"sitePrice": "Adult Admission, ages 13 & over: $22; Child Admission, ages 3-12 years old: $8; Children 2 years & under, with a paid adult: $0",
 "siteUp": true,
 "url": "https://autoshowny.com/"
 },
 "682": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5732,7 +5835,7 @@
 "url": "https://feroxathletics.com/"
 },
 "683": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5754,18 +5857,18 @@
 "url": "https://smithsclovepark.org/"
 },
 "69": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Mon-Thu 9AM – 12AM, Fri-Sat 9AM – 1AM, Sun 9AM – 12AM",
-"sitePrice": "Mon-Fri 9am-5pm $60/hr; Sat-Sun 9am-5pm $65/hr; Sun-Thu 5pm-Closing $65/hr; Fri-Sat 5pm-Closing $70/hr",
+"siteHours": "Sunday-Thursday 9AM – 12AM, Friday-Saturday 9AM – 1AM",
+"sitePrice": "Mon-Fri 9am-5pm $60/hr, Sat-Sun 9am-5pm $65/hr, Sun-Thu 5pm-Closing $65/hr, Fri-Sat 5pm-Closing $70/hr",
 "siteUp": true,
 "url": "https://melodylanesny.com"
 },
 "691": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -5776,7 +5879,7 @@
 "url": "https://www.nycgovparks.org/parks/fdr-boardwalk-and-beach"
 },
 "692": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5787,7 +5890,7 @@
 "url": "https://parks.ny.gov/parks/jonesbeach/"
 },
 "693": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "no hours or prices found in the page text",
 "price": "not_found",
@@ -5798,7 +5901,7 @@
 "url": "https://ellenvilleflightpark.com/"
 },
 "694": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 405)",
 "price": "not_found",
@@ -5809,7 +5912,7 @@
 "url": "https://www.nycgovparks.org/parks/planeview-park"
 },
 "699": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 403)",
 "price": "not_found",
@@ -5820,23 +5923,23 @@
 "url": "https://www.buildabear.com/locations?StoreID=405"
 },
 "7": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
-"hours": "not_found",
-"note": "Open bounce limited to school breaks, select Fridays/weekends; check calendar",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
+"note": "Open bounce sessions are limited to school breaks, some Fridays, and occasional weekends",
 "price": "same",
 "priceChanged": false,
-"siteHours": "",
-"sitePrice": "Open Bounce (1.5hrs): $24.95 for first child, $19.95 for each additional child. Adults are FREE.",
+"siteHours": "Tuesday thru Thursday; 10am - 6pm; CLOSED ON MONDAYS",
+"sitePrice": "Open Bounce (1.5hrs): $24.95 for first child, $19.95 for each additional child; Adults are FREE",
 "siteUp": true,
 "url": "https://www.bounceu.com/elmsford-ny/"
 },
 "70": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Mon–Fri: 12:00pm – 11:00pm, Sat: 10:00am – 10:00pm, Sun: 10:00am – 8:00pm",
+"siteHours": "Monday – Friday: 12:00pm – 11:00pm; Saturday: 10:00am – 10:00pm; Sunday: 10:00am – 8:00pm",
 "sitePrice": "Day Pass: $24.00, $21.00; Gear Rental: $10.00",
 "siteUp": true,
 "url": "https://njrockgym.com/"
@@ -5864,9 +5967,9 @@
 "url": "https://cliffwalk.com/"
 },
 "71": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
-"hours": "different",
-"note": "Website says permanently closed.",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
+"note": "Website says permanently closed",
 "price": "not_found",
 "priceChanged": false,
 "siteHours": "",
@@ -5875,7 +5978,7 @@
 "url": "https://www.pumpitupparty.com/roselle-park-nj/"
 },
 "72": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "social media page",
 "price": "not_found",
@@ -5886,41 +5989,41 @@
 "url": "https://www.facebook.com/OceansPlayhouse/"
 },
 "73": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Monday – Thursday: 2 p.m. – 9 p.m., Friday: 2 p.m. – 10 p.m., Saturday: 12 p.m. – 10 p.m., Sunday: 12 p.m. – 8 p.m.",
+"siteHours": "Monday – Thursday: 2 p.m. – 9 p.m.; Friday: 2 p.m. – 10 p.m.; Saturday: 12 p.m. – 10 p.m.; Sunday: 12 p.m. – 8 p.m.",
 "sitePrice": "Little Monsters – $15.00; Big Monsters – $16.00; Seniors, Military, EMT, First Responders, College Students – $14.00",
 "siteUp": true,
 "url": "https://monsterminigolf.com/locations/us/nj/paramus/"
 },
 "74": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "Sun-Thu 10AM to 12AM (Midnight), Fri-Sat 10AM to 1AM",
-"sitePrice": "Shoes rental $5.25; Bowling Mon-Thu $8.75-$39.50, Fri $9.25-$45.00, Sun/Holiday $10.25-$43.00; Billiards/Ping Pong $11.00-$19.00; Karaoke $17.25-$97.75",
+"sitePrice": "Shoes rental $5.25; Bowling: Mon-Thu $8.75 - $39.50, Fri $9.25 - $45.00, Sun/Holiday $10.25 - $43.00; Billiards/Ping Pong $11.00-$19.00; Karaoke $17.25-$97.75",
 "siteUp": true,
 "url": "https://www.round1usa.com/locations/016bwm"
 },
 "75": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
-"note": "Open play hours scheduled by session",
+"note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "",
-"sitePrice": "Open Jump: $25.95 per child; Glow: $19.95 per child; $22.95 per child",
+"sitePrice": "Open Jump: $25.95/child; Glow: $19.95/child; $22.95/child",
 "siteUp": true,
 "url": "https://www.pumpitupparty.com/great-neck-ny/"
 },
 "76": {
 "checkedAt": "2026-12-06T18:24:52+00:00",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
@@ -5931,7 +6034,7 @@
 "url": "https://www.peddlersandparchments.com/escape-room-brooklyn"
 },
 "77": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "website could not be loaded (HTTP 0)",
 "price": "not_found",
@@ -5943,72 +6046,74 @@
 },
 "78": {
 "checkedAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "8am - 7pm, 365 days a year",
 "sitePrice": "Grip socks are required for anyone using the play equipment and are available for $1",
-"siteUp": true,
+"siteUp": false,
 "url": "https://spaceclub.com/"
 },
 "79": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "different",
 "priceChanged": true,
 "siteHours": "",
-"sitePrice": "120-MIN TICKET $33.99",
+"sitePrice": "120-MIN TICKET: $33.99",
 "siteUp": true,
 "url": "https://www.skyzone.com/south-plainfield-piscataway-nj/"
 },
 "8": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
-"hours": "different",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Monday 4-7, Tuesday 4-7",
+"siteHours": "",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://www.bouncesafari.com/"
 },
 "80": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
-"hours": "different",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
 "note": "",
 "price": "different",
 "priceChanged": true,
-"siteHours": "Mon-Wed 11:00-20:00",
-"sitePrice": "120-MIN TICKET: $33.99 (Pricing varies Fri-Sun and on peak days)",
+"siteHours": "",
+"sitePrice": "120-MIN TICKET: $33.99",
 "siteUp": true,
 "url": "https://www.skyzone.com/spring-valley-ny/"
 },
 "81": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Monday - Thursday: 12 PM - 10 PM, Friday: 12 PM-11 PM, Saturday: 10 AM-11 PM, Sunday: 10 AM-10 PM",
+"siteHours": "Monday - Thursday: 12 PM - 10 PM; Friday: 12 PM-11 PM; Saturday: 10 AM-11 PM; Sunday: 10 AM-10 PM",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://www.rpmraceway.com/locations/long-island-ny"
 },
 "82": {
 "checkedAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "8am - 7pm, 365 days a year",
 "sitePrice": "Grip socks are required for anyone using the play equipment and are available for $1",
-"siteUp": true,
+"siteUp": false,
 "url": "https://spaceclub.com/"
 },
 "83": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -6019,18 +6124,18 @@
 "url": "https://www.sloomoo.com/locations/new-york"
 },
 "84": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "different",
 "priceChanged": true,
-"siteHours": "Mon-Wed 11:00-20:00",
-"sitePrice": "120-MIN TICKET: $33.99 (Pricing varies Fri-Sun and on peak days)",
+"siteHours": "Monday: 11:00 - 20:00; Tuesday: 11:00 - 20:00; Wednesday: 11:00 - 20:00",
+"sitePrice": "120-MIN TICKET: $33.99",
 "siteUp": true,
 "url": "https://www.skyzone.com/mt-kisco/"
 },
 "85": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -6042,7 +6147,7 @@
 },
 "86": {
 "checkedAt": "2026-10-02T10:17:18Z",
-"downAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "",
 "note": "Admission prices not found",
 "price": "",
@@ -6053,28 +6158,29 @@
 },
 "87": {
 "checkedAt": "2026-12-11T02:58:58+00:00",
+"downAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
 "siteHours": "8am - 7pm, 365 days a year",
 "sitePrice": "Grip socks are required for anyone using the play equipment and are available for $1",
-"siteUp": true,
+"siteUp": false,
 "url": "https://spaceclub.com/"
 },
 "88": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
-"hours": "different",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
 "note": "",
 "price": "different",
 "priceChanged": true,
-"siteHours": "Mon-Wed 12:00 PM - 8:00 PM",
+"siteHours": "",
 "sitePrice": "120-MIN TICKET: $33.99",
 "siteUp": true,
 "url": "https://www.skyzone.com/springfield-nj/"
 },
 "89": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "social media page",
 "price": "not_found",
@@ -6085,7 +6191,7 @@
 "url": "https://www.facebook.com/RunningKidsInc/"
 },
 "9": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "same",
@@ -6096,51 +6202,51 @@
 "url": "https://mikdashtour.com/"
 },
 "90": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
-"hours": "same",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "not_found",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Sun 9:00 AM - 8:00 PM, Mon 9:00 AM - 10:00 PM",
-"sitePrice": "Monday: Adult Day Passes BOGO; Friday: Happy Hour all day passes $14 from 5pm-close",
+"siteHours": "",
+"sitePrice": "MONDAY : Adult Day Passes: Buy One, Get One!; FRIDAY: Happy Hour! - All day passes are $14 from 5pm-close!",
 "siteUp": true,
 "url": "https://gravityvault.com/locations/upper-saddle-river-nj"
 },
 "91": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Mon-Tue: Closed, Wed: 3PM-8PM, Fri: 3PM-10PM, Sat: 11AM-10PM, Sun: 11AM-8PM",
+"siteHours": "Monday: Closed; Wednesday: 3PM - 8PM; Friday: 3PM - 10PM; Saturday: 11AM - 10PM; Sunday: 11AM - 8PM",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://thecastlefuncenter.com/"
 },
 "92": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Monday: Closed, Tuesday–Thursday: 4:00 PM – 8:30 PM, Friday: 12:00 PM – 12:00 AM, Saturday: 10:30 AM – 12:00 AM, Sunday: 10:30 AM – 7:30 PM",
-"sitePrice": "Weekday games (Tuesday, Wednesday, and Thursday): $30 per game per player. Weekend games (Friday, Saturday, and Sunday): $40 per game per person.",
+"siteHours": "Monday: Closed; Tuesday–Thursday: 4:00 PM – 8:30 PM; Friday: 12:00 PM – 12:00 AM; Saturday: 10:30 AM – 12:00 AM; Sunday: 10:30 AM – 7:30 PM",
+"sitePrice": "Weekday games (Tue-Thu): $30 per game per player; Weekend games (Fri-Sun): $40 per game per person",
 "siteUp": true,
 "url": "https://tacopslasertag.com/contact/fairfield-nj/"
 },
 "93": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "Hours vary weekly",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Mon–Wed: Closed, Thu: 3pm–8pm, Fri: 3pm–9:30pm, Sat: 1pm–8:30pm, Sun: 3pm–8pm",
-"sitePrice": "$4/per ride, $5.50/per climb, $6.75/per ride, $10/per game",
+"siteHours": "Mon–Wed closed, Thurs 3pm–8pm, Fri 3pm–9:30pm, Sat 1pm–8:30pm, Sun 3pm–8pm",
+"sitePrice": "$4/ per ride, $5.50/ per climb, $6.75/ per ride, $10/ per game",
 "siteUp": true,
 "url": "https://sportimeusa.com"
 },
 "94": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "",
 "price": "not_found",
@@ -6151,40 +6257,40 @@
 "url": "https://fialkoffskosherpizza.com/"
 },
 "95": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
-"hours": "same",
-"note": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
+"note": "Incomplete hours listed on website",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Sun 9:00 AM - 8:00 PM, Mon 9:00 AM - 10:00 PM",
+"siteHours": "Sunday 9:00 AM - 8:00 PM; Monday 9:00 AM - 10:00 PM",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://gravityvault.com/locations/poughkeepsie-ny"
 },
 "96": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "same",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Monday: Closed, Tuesday–Thursday: 4:00 PM – 8:30 PM, Friday: 12:00 PM – 12:00 AM, Saturday: 10:30 AM – 12:00 AM, Sunday: 10:30 AM – 7:30 PM",
-"sitePrice": "Weekday games (Tuesday, Wednesday, and Thursday): $30 per game per player. Weekend games (Friday, Saturday, and Sunday): $40 per game per person.",
+"siteHours": "Monday: Closed; Tuesday–Thursday: 4:00 PM – 8:30 PM; Friday: 12:00 PM – 12:00 AM; Saturday: 10:30 AM – 12:00 AM; Sunday: 10:30 AM – 7:30 PM",
+"sitePrice": "Weekday games (Tue-Thu): $30 per game per player; Weekend games (Fri-Sun): $40 per game per person",
 "siteUp": true,
 "url": "https://tacopslasertag.com/contact/florham-park/"
 },
 "97": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "different",
 "note": "",
 "price": "same",
 "priceChanged": false,
-"siteHours": "Mon: 11:00 am – 12:00 am; Fri: 11:00 am – 1:00 am; Sat: 9:00 am – 1:00 am; Sun: 9:00 am – 11:00 pm",
-"sitePrice": "$31.25/race ($32.50/race); 2 races: $58.00; 3 races: $81.00",
+"siteHours": "Mon-Thu: 11:00 am – 12:00 am, Fri: 11:00 am – 1:00 am, Sat: 9:00 am – 1:00 am, Sun: 9:00 am – 11:00 pm",
+"sitePrice": "$31.25/race; $58.00; $81.00; $32.50/race",
 "siteUp": true,
 "url": "https://www.superchargednj.com/"
 },
 "98": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
+"checkedAt": "2026-12-12T02:59:01+00:00",
 "hours": "not_found",
 "note": "social media page",
 "price": "not_found",
@@ -6195,12 +6301,12 @@
 "url": "https://www.facebook.com/p/Thrillz-High-Flying-Adventure-Park-100089657712392/"
 },
 "99": {
-"checkedAt": "2026-12-11T02:58:58+00:00",
-"hours": "not_found",
-"note": "",
+"checkedAt": "2026-12-12T02:59:01+00:00",
+"hours": "different",
+"note": "Incomplete hours listed on website",
 "price": "not_found",
 "priceChanged": false,
-"siteHours": "Sunday 9:00 AM - 8:00 PM, Monday 9:00 AM - 10:00 PM",
+"siteHours": "Sunday 9:00 AM - 8:00 PM; Monday 9:00 AM - 10:00 PM",
 "sitePrice": "",
 "siteUp": true,
 "url": "https://gravityvault.com/locations/melville-ny"
